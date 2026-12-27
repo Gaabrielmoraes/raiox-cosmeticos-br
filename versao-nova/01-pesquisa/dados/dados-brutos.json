@@ -1,0 +1,714 @@
+{
+  "jinicosmeticos.com.br": {
+    "dominio": "jinicosmeticos.com.br",
+    "coletado_em": "2026-12-27T17:13:41",
+    "identificacao": {
+      "plataforma": "?",
+      "apps": [
+        "bold",
+        "gtag",
+        "gtm",
+        "pinterest",
+        "snap",
+        "tiktok",
+        "vitals"
+      ],
+      "pixel_meta": [],
+      "perfis_sociais": [
+        "http://www.facebook.com/2008/fbml",
+        "https://instagram.com/jinicosmeticos",
+        "https://www.facebook.com/jinicosmeticos",
+        "https://www.facebook.com/tr",
+        "https://www.tiktok.com/@jinicosmeticos"
+      ],
+      "nota_social": null
+    },
+    "catalogo": {
+      "erro": "products.json inacessivel ou vazio"
+    },
+    "best_sellers": {
+      "erro": "nenhuma colecao de best sellers publica encontrada",
+      "tentado": [
+        "best-sellers",
+        "bestsellers",
+        "best-selling",
+        "bestseller",
+        "top-sellers",
+        "meistverkauft",
+        "mais-vendidos",
+        "los-mas-vendidos",
+        "best"
+      ]
+    },
+    "wayback": {
+      "primeira_captura": "2023-10-30",
+      "dias_arquivados": 30,
+      "erro": null
+    },
+    "tranco": {
+      "rank_atual": 800159,
+      "rank_antigo": 792276,
+      "dias": 41,
+      "variacao": -7883,
+      "tendencia": "caindo",
+      "nota": "rank menor = mais trafego"
+    },
+    "sitemap": {
+      "total_urls": 250,
+      "paginas": [],
+      "possiveis_advertoriais": [],
+      "erro": null
+    },
+    "reviews": {
+      "erro": "Judge.me nao acessivel (loja pode usar Loox/Okendo: inspecionar XHR da PDP via Playwright)"
+    },
+    "social": {
+      "jinicosmeticos": {
+        "seguidores": "254K",
+        "posts": "742",
+        "raw": "254K Followers, 1,072 Following, 742 Posts - See Instagram photos and videos from JINI Cosm&#xe9;ticos &#x1f380; (&#064;jinicosmeticos)"
+      }
+    }
+  },
+  "kokeshi.com.br": {
+    "dominio": "kokeshi.com.br",
+    "coletado_em": "2026-12-27T17:13:54",
+    "identificacao": {
+      "plataforma": "shopify",
+      "apps": [
+        "bold",
+        "clarity",
+        "gtag",
+        "gtm",
+        "hotjar",
+        "judge.me",
+        "klaviyo",
+        "pinterest",
+        "snap",
+        "tiktok"
+      ],
+      "pixel_meta": [],
+      "perfis_sociais": [
+        "https://www.instagram.com/kokeshi.cosmeticos",
+        "https://www.tiktok.com/@kokeshi.cosmeticos"
+      ],
+      "nota_social": null
+    },
+    "catalogo": {
+      "erro": "products.json inacessivel ou vazio"
+    },
+    "best_sellers": {
+      "erro": "nenhuma colecao de best sellers publica encontrada",
+      "tentado": [
+        "best-sellers",
+        "bestsellers",
+        "best-selling",
+        "bestseller",
+        "top-sellers",
+        "meistverkauft",
+        "mais-vendidos",
+        "los-mas-vendidos",
+        "best"
+      ]
+    },
+    "wayback": {
+      "primeira_captura": "2008-12-15",
+      "dias_arquivados": 116,
+      "erro": null
+    },
+    "tranco": {
+      "rank_atual": 77665,
+      "rank_antigo": 74523,
+      "dias": 41,
+      "variacao": -3142,
+      "tendencia": "caindo",
+      "nota": "rank menor = mais trafego"
+    },
+    "sitemap": {
+      "total_urls": 7,
+      "paginas": [],
+      "possiveis_advertoriais": [],
+      "erro": null
+    },
+    "reviews": {
+      "erro": "Judge.me nao acessivel (loja pode usar Loox/Okendo: inspecionar XHR da PDP via Playwright)"
+    },
+    "social": {
+      "kokeshi.cosmeticos": {
+        "seguidores": "2M",
+        "posts": "1,381",
+        "raw": "2M Followers, 4,294 Following, 1,381 Posts - See Instagram photos and videos from KOKESHI COSM&#xc9;TICOS (&#064;kokeshi.cosmeticos)"
+      }
+    }
+  },
+  "eaudeleon.com.br": {
+    "dominio": "eaudeleon.com.br",
+    "coletado_em": "2026-12-27T17:14:04",
+    "identificacao": {
+      "plataforma": "?",
+      "apps": [
+        "bold",
+        "gtag",
+        "gtm",
+        "pinterest",
+        "tiktok",
+        "vitals"
+      ],
+      "pixel_meta": [],
+      "perfis_sociais": [
+        "https://instagram.com/eau.de.leon",
+        "https://www.facebook.com/tr",
+        "https://www.tiktok.com/@eau.de.leon"
+      ],
+      "nota_social": null
+    },
+    "catalogo": {
+      "erro": "products.json inacessivel ou vazio"
+    },
+    "best_sellers": {
+      "erro": "nenhuma colecao de best sellers publica encontrada",
+      "tentado": [
+        "best-sellers",
+        "bestsellers",
+        "best-selling",
+        "bestseller",
+        "top-sellers",
+        "meistverkauft",
+        "mais-vendidos",
+        "los-mas-vendidos",
+        "best"
+      ]
+    },
+    "wayback": {
+      "primeira_captura": "2023-11-01",
+      "dias_arquivados": 15,
+      "erro": null
+    },
+    "tranco": {
+      "rank_atual": 781904,
+      "rank_antigo": 775091,
+      "dias": 41,
+      "variacao": -6813,
+      "tendencia": "caindo",
+      "nota": "rank menor = mais trafego"
+    },
+    "sitemap": {
+      "total_urls": 425,
+      "paginas": [],
+      "possiveis_advertoriais": [],
+      "erro": null
+    },
+    "reviews": {
+      "erro": "Judge.me nao acessivel (loja pode usar Loox/Okendo: inspecionar XHR da PDP via Playwright)"
+    },
+    "social": {
+      "eau.de.leon": {
+        "seguidores": "138K",
+        "posts": "1,096",
+        "raw": "138K Followers, 73 Following, 1,096 Posts - See Instagram photos and videos from Eau de Leon | Decants de Perfumes Importados (&#064;eau.de.leon)"
+      }
+    }
+  },
+  "carolimportados.com.br": {
+    "dominio": "carolimportados.com.br",
+    "coletado_em": "2026-12-27T17:14:16",
+    "identificacao": {
+      "plataforma": "?",
+      "apps": [
+        "bold",
+        "gtag",
+        "gtm",
+        "pinterest",
+        "tiktok"
+      ],
+      "pixel_meta": [],
+      "perfis_sociais": [
+        "http://www.facebook.com/2008/fbml",
+        "https://instagram.com/carolimportadoss",
+        "https://www.facebook.com/carolimportadoss",
+        "https://www.facebook.com/tr",
+        "https://www.tiktok.com/@carol_importadosss"
+      ],
+      "nota_social": null
+    },
+    "catalogo": {
+      "erro": "products.json inacessivel ou vazio"
+    },
+    "best_sellers": {
+      "erro": "nenhuma colecao de best sellers publica encontrada",
+      "tentado": [
+        "best-sellers",
+        "bestsellers",
+        "best-selling",
+        "bestseller",
+        "top-sellers",
+        "meistverkauft",
+        "mais-vendidos",
+        "los-mas-vendidos",
+        "best"
+      ]
+    },
+    "wayback": {
+      "primeira_captura": "2010-12-25",
+      "dias_arquivados": 6,
+      "erro": null
+    },
+    "tranco": {
+      "rank_atual": 2757682,
+      "rank_antigo": 1635404,
+      "dias": 41,
+      "variacao": -1122278,
+      "tendencia": "caindo",
+      "nota": "rank menor = mais trafego"
+    },
+    "sitemap": {
+      "total_urls": 2069,
+      "paginas": [],
+      "possiveis_advertoriais": [],
+      "erro": null
+    },
+    "reviews": {
+      "erro": "Judge.me nao acessivel (loja pode usar Loox/Okendo: inspecionar XHR da PDP via Playwright)"
+    },
+    "social": {}
+  },
+  "sahimportados.com.br": {
+    "dominio": "sahimportados.com.br",
+    "coletado_em": "2026-12-27T17:14:27",
+    "identificacao": {
+      "plataforma": "?",
+      "apps": [
+        "bold",
+        "gtag",
+        "gtm",
+        "pinterest",
+        "vitals"
+      ],
+      "pixel_meta": [],
+      "perfis_sociais": [
+        "http://www.facebook.com/2008/fbml",
+        "https://instagram.com/sah_importadoss",
+        "https://www.facebook.com/tr"
+      ],
+      "nota_social": null
+    },
+    "catalogo": {
+      "erro": "products.json inacessivel ou vazio"
+    },
+    "best_sellers": {
+      "erro": "nenhuma colecao de best sellers publica encontrada",
+      "tentado": [
+        "best-sellers",
+        "bestsellers",
+        "best-selling",
+        "bestseller",
+        "top-sellers",
+        "meistverkauft",
+        "mais-vendidos",
+        "los-mas-vendidos",
+        "best"
+      ]
+    },
+    "wayback": {
+      "primeira_captura": null,
+      "dias_arquivados": -1,
+      "erro": "sem registro no Wayback (dominio novo ou nunca arquivado)"
+    },
+    "tranco": {
+      "erro": "sem ranking (trafego abaixo do limiar do Tranco)"
+    },
+    "sitemap": {
+      "total_urls": 788,
+      "paginas": [],
+      "possiveis_advertoriais": [],
+      "erro": null
+    },
+    "reviews": {
+      "erro": "Judge.me nao acessivel (loja pode usar Loox/Okendo: inspecionar XHR da PDP via Playwright)"
+    },
+    "social": {
+      "sah_importadoss": {
+        "seguidores": "11K",
+        "posts": "473",
+        "raw": "11K Followers, 298 Following, 473 Posts - See Instagram photos and videos from Sabrina Perfumes Importados (&#064;sah_importadoss)"
+      }
+    }
+  },
+  "tathiimportados.com": {
+    "dominio": "tathiimportados.com",
+    "coletado_em": "2026-12-27T17:14:36",
+    "identificacao": {
+      "plataforma": "?",
+      "apps": [
+        "bold",
+        "gtag",
+        "gtm",
+        "pinterest",
+        "tiktok",
+        "vitals"
+      ],
+      "pixel_meta": [],
+      "perfis_sociais": [
+        "http://www.facebook.com/2008/fbml",
+        "https://instagram.com/tathiimportadoss",
+        "https://www.facebook.com/tr",
+        "https://www.tiktok.com/@tathi.importados"
+      ],
+      "nota_social": null
+    },
+    "catalogo": {
+      "erro": "products.json inacessivel ou vazio"
+    },
+    "best_sellers": {
+      "erro": "nenhuma colecao de best sellers publica encontrada",
+      "tentado": [
+        "best-sellers",
+        "bestsellers",
+        "best-selling",
+        "bestseller",
+        "top-sellers",
+        "meistverkauft",
+        "mais-vendidos",
+        "los-mas-vendidos",
+        "best"
+      ]
+    },
+    "wayback": {
+      "primeira_captura": "2024-08-20",
+      "dias_arquivados": 10,
+      "erro": null
+    },
+    "tranco": {
+      "erro": "sem ranking (trafego abaixo do limiar do Tranco)"
+    },
+    "sitemap": {
+      "total_urls": 848,
+      "paginas": [],
+      "possiveis_advertoriais": [],
+      "erro": null
+    },
+    "reviews": {
+      "erro": "Judge.me nao acessivel (loja pode usar Loox/Okendo: inspecionar XHR da PDP via Playwright)"
+    },
+    "social": {
+      "tathiimportadoss": {
+        "seguidores": "190K",
+        "posts": "1,184",
+        "raw": "190K Followers, 1,826 Following, 1,184 Posts - See Instagram photos and videos from &#x1d413;&#x1d400;&#x1d413;&#x1d407;&#x1d408; &#x1d408;&#x1d40c;&#x1d40f;&#x"
+      }
+    }
+  },
+  "lemoritz.com.br": {
+    "dominio": "lemoritz.com.br",
+    "coletado_em": "2026-12-27T17:14:48",
+    "identificacao": {
+      "plataforma": "shopify",
+      "apps": [
+        "bold",
+        "clarity",
+        "gtag",
+        "gtm",
+        "hotjar",
+        "judge.me",
+        "klaviyo",
+        "loox",
+        "pinterest",
+        "rebuy",
+        "recharge",
+        "snap",
+        "tiktok",
+        "vitals"
+      ],
+      "pixel_meta": [],
+      "perfis_sociais": [],
+      "nota_social": "nenhum perfil linkado: indicio de operacao 100% trafego pago"
+    },
+    "catalogo": {
+      "erro": "products.json inacessivel ou vazio"
+    },
+    "best_sellers": {
+      "erro": "nenhuma colecao de best sellers publica encontrada",
+      "tentado": [
+        "best-sellers",
+        "bestsellers",
+        "best-selling",
+        "bestseller",
+        "top-sellers",
+        "meistverkauft",
+        "mais-vendidos",
+        "los-mas-vendidos",
+        "best"
+      ]
+    },
+    "wayback": {
+      "primeira_captura": "2023-02-16",
+      "dias_arquivados": 28,
+      "erro": null
+    },
+    "tranco": {
+      "rank_atual": 806445,
+      "rank_antigo": 798087,
+      "dias": 41,
+      "variacao": -8358,
+      "tendencia": "caindo",
+      "nota": "rank menor = mais trafego"
+    },
+    "sitemap": {
+      "total_urls": 6,
+      "paginas": [],
+      "possiveis_advertoriais": [],
+      "erro": null
+    },
+    "reviews": {
+      "erro": "Judge.me nao acessivel (loja pode usar Loox/Okendo: inspecionar XHR da PDP via Playwright)"
+    },
+    "social": {}
+  },
+  "kscosmeticos.com.br": {
+    "dominio": "kscosmeticos.com.br",
+    "coletado_em": "2026-12-27T17:14:58",
+    "identificacao": {
+      "plataforma": "?",
+      "apps": [
+        "bold",
+        "gtag",
+        "snap",
+        "tiktok"
+      ],
+      "pixel_meta": [],
+      "perfis_sociais": [
+        "https://www.facebook.com/kscosmeticosofc",
+        "https://www.facebook.com/tr",
+        "https://www.instagram.com/kscosmeticos_ofc"
+      ],
+      "nota_social": null
+    },
+    "catalogo": {
+      "erro": "products.json inacessivel ou vazio"
+    },
+    "best_sellers": {
+      "erro": "nenhuma colecao de best sellers publica encontrada",
+      "tentado": [
+        "best-sellers",
+        "bestsellers",
+        "best-selling",
+        "bestseller",
+        "top-sellers",
+        "meistverkauft",
+        "mais-vendidos",
+        "los-mas-vendidos",
+        "best"
+      ]
+    },
+    "wayback": {
+      "primeira_captura": "2019-08-23",
+      "dias_arquivados": 75,
+      "erro": null
+    },
+    "tranco": {
+      "rank_atual": 746359,
+      "rank_antigo": 796461,
+      "dias": 41,
+      "variacao": 50102,
+      "tendencia": "subindo",
+      "nota": "rank menor = mais trafego"
+    },
+    "sitemap": {
+      "total_urls": 469,
+      "paginas": [],
+      "possiveis_advertoriais": [],
+      "erro": null
+    },
+    "reviews": {
+      "erro": "Judge.me nao acessivel (loja pode usar Loox/Okendo: inspecionar XHR da PDP via Playwright)"
+    },
+    "social": {
+      "kscosmeticos_ofc": {
+        "seguidores": "495K",
+        "posts": "1,913",
+        "raw": "495K Followers, 227 Following, 1,913 Posts - See Instagram photos and videos from KS Cosme&#x301;ticos (&#064;kscosmeticos_ofc)"
+      }
+    }
+  },
+  "beautysecrets.com.br": {
+    "dominio": "beautysecrets.com.br",
+    "coletado_em": "2026-12-27T17:15:10",
+    "identificacao": {
+      "plataforma": "?",
+      "apps": [
+        "pinterest",
+        "tiktok"
+      ],
+      "pixel_meta": [],
+      "perfis_sociais": [
+        "https://www.facebook.com/tr"
+      ],
+      "nota_social": null
+    },
+    "catalogo": {
+      "erro": "products.json inacessivel ou vazio"
+    },
+    "best_sellers": {
+      "erro": "nenhuma colecao de best sellers publica encontrada",
+      "tentado": [
+        "best-sellers",
+        "bestsellers",
+        "best-selling",
+        "bestseller",
+        "top-sellers",
+        "meistverkauft",
+        "mais-vendidos",
+        "los-mas-vendidos",
+        "best"
+      ]
+    },
+    "wayback": {
+      "primeira_captura": "2010-03-09",
+      "dias_arquivados": 17,
+      "erro": null
+    },
+    "tranco": {
+      "erro": "sem ranking (trafego abaixo do limiar do Tranco)"
+    },
+    "sitemap": {
+      "total_urls": 3,
+      "paginas": [],
+      "possiveis_advertoriais": [],
+      "erro": null
+    },
+    "reviews": {
+      "erro": "Judge.me nao acessivel (loja pode usar Loox/Okendo: inspecionar XHR da PDP via Playwright)"
+    },
+    "social": {}
+  },
+  "duzan.com.br": {
+    "dominio": "duzan.com.br",
+    "coletado_em": "2026-12-27T17:15:18",
+    "identificacao": {
+      "plataforma": "shopify",
+      "apps": [
+        "bold",
+        "gtag",
+        "gtm",
+        "pinterest",
+        "tiktok",
+        "vitals"
+      ],
+      "pixel_meta": [],
+      "perfis_sociais": [
+        "https://instagram.com/duzan_parfum",
+        "https://www.facebook.com/tr",
+        "https://www.tiktok.com/@duzan_parfum"
+      ],
+      "nota_social": null
+    },
+    "catalogo": {
+      "erro": "products.json inacessivel ou vazio"
+    },
+    "best_sellers": {
+      "erro": "nenhuma colecao de best sellers publica encontrada",
+      "tentado": [
+        "best-sellers",
+        "bestsellers",
+        "best-selling",
+        "bestseller",
+        "top-sellers",
+        "meistverkauft",
+        "mais-vendidos",
+        "los-mas-vendidos",
+        "best"
+      ]
+    },
+    "wayback": {
+      "primeira_captura": "2024-04-18",
+      "dias_arquivados": 8,
+      "erro": null
+    },
+    "tranco": {
+      "erro": "sem ranking (trafego abaixo do limiar do Tranco)"
+    },
+    "sitemap": {
+      "total_urls": 643,
+      "paginas": [],
+      "possiveis_advertoriais": [],
+      "erro": null
+    },
+    "reviews": {
+      "erro": "Judge.me nao acessivel (loja pode usar Loox/Okendo: inspecionar XHR da PDP via Playwright)"
+    },
+    "social": {
+      "duzan_parfum": {
+        "seguidores": "49K",
+        "posts": "469",
+        "raw": "49K Followers, 464 Following, 469 Posts - See Instagram photos and videos from Duzan Parfum | Perfumes importados &amp; Originais (&#064;duzan_parfum)"
+      }
+    }
+  },
+  "lojas": [
+    {
+      "slug": "jini",
+      "nome": "Jini Cosméticos",
+      "dominio": "jinicosmeticos.com.br",
+      "ativos": 93,
+      "historico": 150,
+      "sobrevivencia_pct": 62,
+      "veredito": "MODELAR",
+      "modelo": "REVENDA MULTIMARCA",
+      "nivel": "MÉDIO",
+      "produto_campeao": "SKIN1004 Ampola Madagascar Centella 55ml",
+      "faturamento_central": 128616
+    },
+    {
+      "slug": "ks",
+      "nome": "KS Cosméticos",
+      "dominio": "kscosmeticos.com.br",
+      "ativos": 222,
+      "historico": 686,
+      "sobrevivencia_pct": 32,
+      "veredito": "MODELAR",
+      "modelo": "REVENDA MULTIMARCA",
+      "nivel": "MÉDIO",
+      "produto_campeao": "SKIN1004 Madagascar Centella Ampola Facial 100ml",
+      "faturamento_central": 121176
+    },
+    {
+      "slug": "tathi",
+      "nome": "Tathi Importados",
+      "dominio": "tathiimportados.com",
+      "ativos": 83,
+      "historico": 120,
+      "sobrevivencia_pct": 69,
+      "veredito": "OBSERVAR",
+      "modelo": "DECANT (FRACIONA)",
+      "nivel": "MÉDIO",
+      "produto_campeao": "Club de Nuit Elite (Armaf), decant",
+      "faturamento_central": 14235
+    },
+    {
+      "slug": "duzan",
+      "nome": "Duzan Parfum",
+      "dominio": "duzan.com.br",
+      "ativos": 33,
+      "historico": 66,
+      "sobrevivencia_pct": 50,
+      "veredito": "OBSERVAR",
+      "modelo": "DECANT (FRACIONA)",
+      "nivel": "MÉDIO",
+      "produto_campeao": "Layali Mahra 100ml (coleção \"Árabes lacrados por R$ 139,90\")",
+      "faturamento_central": 3780
+    },
+    {
+      "slug": "sah",
+      "nome": "Sah Importados",
+      "dominio": "sahimportados.com.br",
+      "ativos": 12,
+      "historico": 12,
+      "sobrevivencia_pct": 100,
+      "veredito": "OBSERVAR",
+      "modelo": "DECANT (FRACIONA)",
+      "nivel": "MÉDIO",
+      "produto_campeao": "Decant Valaya (Parfums de Marly)",
+      "faturamento_central": 4785
+    }
+  ]
+}

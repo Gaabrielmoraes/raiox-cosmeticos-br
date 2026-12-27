@@ -1,0 +1,42 @@
+{
+  "data": "2026-12-27",
+  "viewport": "390x844, headless, laboratório",
+  "perf": {
+    "jini": {
+      "dcl": 866,
+      "load": 2332,
+      "req": 77,
+      "kb": 1219,
+      "js": 20,
+      "img": 13,
+      "fail": 8
+    },
+    "ks": {
+      "dcl": 951,
+      "load": 1395,
+      "req": 147,
+      "kb": 2305,
+      "js": 45,
+      "img": 93,
+      "fail": 9
+    },
+    "tathi": {
+      "dcl": 1302,
+      "load": 2881,
+      "req": 109,
+      "kb": 8743,
+      "js": 39,
+      "img": 24,
+      "fail": 2
+    },
+    "duzan": {
+      "dcl": 854,
+      "load": 2307,
+      "req": 87,
+      "kb": 3115,
+      "js": 31,
+      "img": 16,
+      "fail": 2
+    }
+  }
+}

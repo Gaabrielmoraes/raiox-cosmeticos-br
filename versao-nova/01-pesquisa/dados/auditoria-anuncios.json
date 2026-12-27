@@ -1,0 +1,164 @@
+{
+  "data": "2026-12-27",
+  "fonte": "conector Meta Ads (ads_library_search, page_ids, ACTIVE e ALL)",
+  "lojas": [
+    {
+      "loja": "Jini Cosméticos",
+      "dominio": "jinicosmeticos.com.br",
+      "metodo": "dominio",
+      "page_ids": [
+        "101299946293841"
+      ],
+      "tentativas": [
+        "search_terms=jinicosmeticos.com.br"
+      ],
+      "reportado": {
+        "ativos": 93,
+        "historico": 150
+      },
+      "biblioteca": {
+        "ativos": 93,
+        "historico": 150
+      },
+      "nota": "busca por domínio devolveu 129 (ALL, todas as páginas que linkam o domínio); a contagem da ficha usa o page_id confirmado"
+    },
+    {
+      "loja": "KS Cosméticos",
+      "dominio": "kscosmeticos.com.br",
+      "metodo": "dominio",
+      "page_ids": [
+        "102119941480242"
+      ],
+      "tentativas": [
+        "search_terms=kscosmeticos.com.br"
+      ],
+      "reportado": {
+        "ativos": 222,
+        "historico": 686
+      },
+      "biblioteca": {
+        "ativos": 222,
+        "historico": 686
+      },
+      "nota": ""
+    },
+    {
+      "loja": "Tathi Importados",
+      "dominio": "tathiimportados.com",
+      "metodo": "dominio",
+      "page_ids": [
+        "222780957588874"
+      ],
+      "tentativas": [
+        "search_terms=tathiimportados.com"
+      ],
+      "reportado": {
+        "ativos": 83,
+        "historico": 120
+      },
+      "biblioteca": {
+        "ativos": 83,
+        "historico": 120
+      },
+      "nota": ""
+    },
+    {
+      "loja": "Duzan Parfum",
+      "dominio": "duzan.com.br",
+      "metodo": "dominio",
+      "page_ids": [
+        "242935852232093"
+      ],
+      "tentativas": [
+        "search_terms=duzan.com.br"
+      ],
+      "reportado": {
+        "ativos": 33,
+        "historico": 66
+      },
+      "biblioteca": {
+        "ativos": 33,
+        "historico": 66
+      },
+      "nota": ""
+    },
+    {
+      "loja": "Sah Importados",
+      "dominio": "sahimportados.com.br",
+      "metodo": "dominio",
+      "page_ids": [
+        "721146024615801"
+      ],
+      "tentativas": [
+        "search_terms=sahimportados.com.br"
+      ],
+      "reportado": {
+        "ativos": 12,
+        "historico": 12
+      },
+      "biblioteca": {
+        "ativos": 12,
+        "historico": 12
+      },
+      "nota": "ativos = histórico confirmado nas duas chamadas (ACTIVE e ALL), não é chamada pulada: operação pequena que não desligou nenhum anúncio"
+    }
+  ],
+  "resultado": {
+    "avaliado_em": "2026-12-27",
+    "aprovado": true,
+    "problemas": [],
+    "avisos": [],
+    "lojas": [
+      {
+        "loja": "Jini Cosméticos",
+        "dominio": "jinicosmeticos.com.br",
+        "metodo": "dominio",
+        "reportado_ativos": 93,
+        "biblioteca_ativos": 93,
+        "biblioteca_historico": 150,
+        "divergencia_pct": 0,
+        "ok": true
+      },
+      {
+        "loja": "KS Cosméticos",
+        "dominio": "kscosmeticos.com.br",
+        "metodo": "dominio",
+        "reportado_ativos": 222,
+        "biblioteca_ativos": 222,
+        "biblioteca_historico": 686,
+        "divergencia_pct": 0,
+        "ok": true
+      },
+      {
+        "loja": "Tathi Importados",
+        "dominio": "tathiimportados.com",
+        "metodo": "dominio",
+        "reportado_ativos": 83,
+        "biblioteca_ativos": 83,
+        "biblioteca_historico": 120,
+        "divergencia_pct": 0,
+        "ok": true
+      },
+      {
+        "loja": "Duzan Parfum",
+        "dominio": "duzan.com.br",
+        "metodo": "dominio",
+        "reportado_ativos": 33,
+        "biblioteca_ativos": 33,
+        "biblioteca_historico": 66,
+        "divergencia_pct": 0,
+        "ok": true
+      },
+      {
+        "loja": "Sah Importados",
+        "dominio": "sahimportados.com.br",
+        "metodo": "dominio",
+        "reportado_ativos": 12,
+        "biblioteca_ativos": 12,
+        "biblioteca_historico": 12,
+        "divergencia_pct": 0,
+        "ok": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lacrê · Home (maquete)</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,"Segoe UI",sans-serif;background:#FBF7F3;color:#2A2522;line-height:1.5}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;letter-spacing:.01em}
+a{color:inherit;text-decoration:none}
+.ann{background:#2F5D50;color:#FBF7F3;text-align:center;font-size:13px;padding:8px 12px}
+.hd{display:flex;align-items:center;justify-content:space-between;padding:16px 40px;border-bottom:1px solid #E6DAD2;background:#FBF7F3}
+.logo{font-family:"Cormorant Garamond",Georgia,serif;font-size:30px;color:#2F5D50;letter-spacing:.06em}
+.nav{display:flex;gap:28px;font-size:14px}
+.ic{font-size:14px;color:#2F5D50}
+.ph{background:#F2E8E1;border:1.5px dashed #C9B8AC;color:#7A6A60;font-size:12px;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;border-radius:10px}
+.hero{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center;padding:56px 40px}
+.hero h1{font-size:54px;line-height:1.05;color:#2F5D50}
+.hero p{font-size:17px;margin:16px 0 24px;max-width:460px}
+.btn{display:inline-block;background:#2F5D50;color:#FBF7F3;padding:14px 26px;border-radius:999px;font-weight:600;font-size:15px}
+.btn.alt{background:transparent;color:#2F5D50;border:1.5px solid #2F5D50;margin-left:10px}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:22px 40px;background:#fff;border-top:1px solid #E6DAD2;border-bottom:1px solid #E6DAD2}
+.trust div{font-size:13px;text-align:center}
+.trust b{display:block;color:#2F5D50;font-size:14px}
+.sec{padding:52px 40px}
+.sec h2{font-size:36px;color:#2F5D50;margin-bottom:6px}
+.sub{color:#6E625B;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid #E6DAD2;border-radius:14px;padding:14px}
+.card .ph{height:240px}
+.card h3{font-size:21px;margin:12px 0 4px}
+.price{font-weight:700;color:#2F5D50}.price s{color:#9A8C84;font-weight:400;margin-left:6px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.step{background:#fff;border-radius:14px;padding:22px;border:1px solid #E6DAD2}
+.step .n{font-family:"Cormorant Garamond",serif;font-size:40px;color:#E8A7A0}
+.kit{display:grid;grid-template-columns:1.1fr 1fr;gap:36px;align-items:center;background:#2F5D50;color:#FBF7F3;border-radius:20px;margin:0 40px;padding:36px}
+.kit h2{color:#FBF7F3;font-size:38px}
+.kit .ph{height:300px;background:#3d6f61;border-color:#7fa597;color:#dbe7e2}
+.kit .btn{background:#E8A7A0;color:#2A2522}
+.rev{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rev .card p{font-size:14px}
+.ft{background:#2A2522;color:#E6DAD2;padding:36px 40px;font-size:13px;display:grid;grid-template-columns:2fr 1fr 1fr;gap:24px;margin-top:52px}
+.ft b{color:#fff;display:block;margin-bottom:6px}
+@media (max-width:760px){
+ .hd{padding:14px 18px}.nav{display:none}
+ .hero{grid-template-columns:1fr;padding:28px 18px;gap:20px}.hero h1{font-size:38px}
+ .hero .ph{order:-1;height:300px!important}
+ .btn.alt{margin:10px 0 0}
+ .trust{grid-template-columns:1fr 1fr;padding:18px}
+ .sec{padding:36px 18px}.grid,.steps,.rev{grid-template-columns:1fr}
+ .kit{grid-template-columns:1fr;margin:0 18px;padding:24px}
+ .ft{grid-template-columns:1fr;padding:28px 18px}
+}
+</style></head><body>
+<!-- BLOCO NOVO: barra de anúncio (announcement) -->
+<div class="ann">Skincare coreano original e lacrado, com nota fiscal · Frete grátis acima de R$ 299</div>
+<header class="hd"><div class="logo">lacrê</div><nav class="nav"><a>Rotina Centella</a><a>Kits e Presentes</a><a>Perfumes Árabes Lacrados</a><a>Como sabemos que é original</a></nav><div class="ic">Buscar · Conta · Sacola (0)</div></header>
+
+<!-- BLOCO: hero -->
+<section class="hero">
+ <div>
+  <h1>Original, lacrado e com nota.</h1>
+  <p>Skincare coreano escolhido a dedo, com foto da validade antes do envio. Você recebe exatamente o que saiu da fábrica.</p>
+  <a class="btn">Montar minha rotina</a><a class="btn alt">Ver kits para presente</a>
+ </div>
+ <div class="ph" style="height:420px">IMAGEM 0 · banner_home · mão abrindo caixa lacrada na bancada do banheiro, ampola âmbar ao lado, luz de janela (prompt em Identidade e imagens)</div>
+</section>
+
+<!-- BLOCO: trust-bar -->
+<section class="trust">
+ <div><b>Lacrado de fábrica</b>nunca aberto, nunca fracionado</div>
+ <div><b>Nota fiscal</b>de distribuidor autorizado</div>
+ <div><b>Foto da validade</b>enviada antes do despacho</div>
+ <div><b>7 dias para desistir</b>reembolso integral</div>
+</section>
+
+<!-- BLOCO: shop-by-occasion -->
+<section class="sec">
+ <h2>Comece pela linha mais pedida</h2>
+ <p class="sub">A linha Centella é a mais anunciada pelas lojas de skincare coreano do Brasil. Monte a rotina em 3 passos.</p>
+ <div class="grid">
+  <div class="card"><div class="ph">IMAGEM · Espuma de Limpeza Centella 125ml, packshot lacrado</div><h3>Espuma de Limpeza Centella</h3><div class="price">R$ 149,90<s>R$ 169,90</s></div></div>
+  <div class="card"><div class="ph">IMAGEM · Ampola Centella 55ml, frasco âmbar com conta-gotas</div><h3>Ampola Madagascar Centella</h3><div class="price">R$ 169,90<s>R$ 199,90</s></div></div>
+  <div class="card"><div class="ph">IMAGEM · Creme Calmante Centella 75ml, textura em close</div><h3>Creme Calmante Centella</h3><div class="price">R$ 179,90<s>R$ 189,90</s></div></div>
+ </div>
+</section>
+
+<!-- BLOCO: how-it-works -->
+<section class="sec" style="padding-top:0">
+ <h2>Como sabemos que é original</h2>
+ <p class="sub">A dúvida número 1 de quem compra skincare coreano. Por isso mostramos tudo.</p>
+ <div class="steps">
+  <div class="step"><div class="n">1</div><h3>Compramos com nota</h3><p>Só de distribuidor com CNPJ ativo e produto regularizado na Anvisa.</p></div>
+  <div class="step"><div class="n">2</div><h3>Conferimos lote e validade</h3><p>Validade mínima de 12 meses. Anotamos o lote de cada unidade vendida.</p></div>
+  <div class="step"><div class="n">3</div><h3>Mostramos antes de enviar</h3><p>Você recebe no WhatsApp a foto do seu pedido embalado, com a validade aparecendo.</p></div>
+ </div>
+</section>
+
+<!-- BLOCO: the-pair -->
+<section class="kit">
+ <div class="ph">IMAGEM · Kit Rotina Centella aberto: caixa kraft, papel de seda rosé, os 3 produtos lacrados e cartão escrito à mão</div>
+ <div><h2>Kit Rotina Centella 3 Passos</h2><p style="margin:10px 0 18px">Espuma, ampola e creme, embalados para presente. R$ 69,80 de economia e frete grátis.</p><div style="font-size:26px;font-weight:700;margin-bottom:16px">R$ 429,90 <s style="font-size:16px;opacity:.7">R$ 499,70</s></div><a class="btn">Quero o kit</a></div>
+</section>
+
+<!-- BLOCO: reviews -->
+<section class="sec">
+ <h2>Quem já recebeu</h2>
+ <p class="sub">Espaço para as avaliações reais das primeiras clientes (não usar avaliação inventada).</p>
+ <div class="rev">
+  <div class="card"><div class="ph" style="height:160px">IMAGEM 9 · foto real de cliente com o pedido (enviar só com autorização)</div><p style="margin-top:10px">Avaliação real 1, após a primeira venda.</p></div>
+  <div class="card"><div class="ph" style="height:160px">IMAGEM 10 · print do WhatsApp com a foto da validade enviada</div><p style="margin-top:10px">Avaliação real 2.</p></div>
+  <div class="card"><div class="ph" style="height:160px">IMAGEM 11 · unboxing do kit presente</div><p style="margin-top:10px">Avaliação real 3.</p></div>
+ </div>
+</section>
+
+<!-- BLOCO: fecho -->
+<footer class="ft">
+ <div><b>lacrê</b>Revenda de cosméticos originais e lacrados. CNPJ, endereço e telefone aqui (obrigatório no e-commerce).</div>
+ <div><b>Ajuda</b>Frete e entrega<br>Trocas e devoluções (7 dias)<br>Privacidade<br>Termos</div>
+ <div><b>Fale com a gente</b>WhatsApp Business<br>Instagram<br>Seg a sex, 9h às 18h</div>
+</footer>
+</body></html>

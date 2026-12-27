@@ -1,0 +1,796 @@
+{
+  "_comentario": "Contrato de execução da loja Lacrê (revenda de skincare coreano original e lacrado, Brasil). Gerado pelo /raio-x adaptado em 27/12/2026. Preços de venda calibrados pelos concorrentes medidos (Jini, KS). Custos são ESTIMATIVA até cotar com distribuidor importador com nota.",
+  "marca": {
+    "nome": "Lacrê",
+    "pais": "BR",
+    "moeda": "BRL",
+    "idioma": "pt",
+    "paleta": {
+      "bg": "#FBF7F3",
+      "bg2": "#F2E8E1",
+      "primary": "#2F5D50",
+      "accent": "#E8A7A0",
+      "ink": "#2A2522",
+      "good": "#4C8C6B",
+      "line": "#E6DAD2"
+    },
+    "fontes": {
+      "titulo": {
+        "nome": "Cormorant Garamond",
+        "handle": "cormorant_n5"
+      },
+      "corpo": {
+        "nome": "Inter",
+        "handle": "inter_n4"
+      }
+    },
+    "logo": null,
+    "announcement": "Skincare coreano original e lacrado, com nota fiscal · Frete grátis acima de R$ 299"
+  },
+  "identidade_visual": {
+    "logos": [
+      {
+        "tipo": "wordmark",
+        "descricao": "logo principal Lacrê, versão escura para fundo porcelana e versão clara para fundo verde",
+        "prompt": "REFERENCE HIERARCHY: No external reference image. The brand palette and the typographic direction described here are the only sources of truth. If any attached sample conflicts with this text, follow this text.\n\nART DIRECTION: Create a refined typographic wordmark for an online beauty boutique called \"Lacrê\" that resells original, factory-sealed Korean skincare in Brazil. The word must read exactly L-a-c-r-ê, with the circumflex accent clearly drawn on the final e. Use an elegant high-contrast serif in the spirit of Cormorant Garamond, medium weight, generous letter spacing (around +40), lowercase or title case only. Integrate one subtle detail that evokes a seal: the circumflex can be drawn as a tiny wax-seal-like arc or a minimal tab, never a cartoon. Calm, clean, premium, feminine without being sugary.\n\nBRAND FIDELITY: Primary ink #2F5D50 (deep centella green) on porcelain background #FBF7F3. Secondary version: #FBF7F3 letters on #2F5D50 background. Accent rosé #E8A7A0 may appear only in the seal detail. No gradients, no gold foil, no 3D, no shadows.\n\nBRAND AND LEGAL CLEANUP: Do not use or imitate any existing logo (no Korean skincare brand marks, no Hangul characters that spell real brand names, no lab or medical crosses). No taglines, no extra words, no product imagery. The mark must be original.\n\nQUALITY CONTROL: Deliver on a flat background, centered, with clear safe margins. Check that the accent on the ê is visible at small sizes and that the spelling is exactly Lacrê. Format: horizontal 3:1, 3000x1000px, PNG with transparent background plus the two flat-background versions."
+      },
+      {
+        "tipo": "icone_perfil",
+        "descricao": "ícone/favicon e foto de perfil do Instagram, legível a 32x32px",
+        "prompt": "REFERENCE HIERARCHY: Anchor on the Lacrê wordmark already generated (attach it if available). The wordmark defines letterform style; this text defines composition. If they conflict, keep the letterform from the wordmark.\n\nART DIRECTION: Create a square brand icon using only the letter \"L\" with the circumflex accent detail from the wordmark, placed inside a soft round seal shape, like a minimal wax seal seen from above. Bold, simple geometry that stays readable at 32x32px and inside Instagram's circular crop. No thin hairlines that disappear when reduced.\n\nBRAND FIDELITY: Seal shape in #2F5D50, letter in #FBF7F3, tiny accent detail in #E8A7A0. Background #FBF7F3. Flat color only, no texture, no gradient, no gloss.\n\nBRAND AND LEGAL CLEANUP: No text other than the single letter. No product bottles, no droppers, no Korean characters, no resemblance to any existing beauty brand icon or medical symbol.\n\nQUALITY CONTROL: Test mentally at 32px and 110px: the L and the seal outline must still be distinct. Keep the mark inside the central 80% so a circular crop does not cut it. Format: square 1:1, 1080x1080px, PNG."
+      },
+      {
+        "tipo": "capa_facebook",
+        "descricao": "capa da página do Facebook e banner fixo de destaque, respeitando a área do avatar",
+        "prompt": "REFERENCE HIERARCHY: Use the Lacrê wordmark and icon as brand anchors (attach them). Any product shown must look like generic sealed skincare boxes and bottles without readable third-party logos. This text overrides any attached photo for composition.\n\nART DIRECTION: Photographic flat-lay on a warm porcelain stone surface: three sealed skincare cartons still in clear shrink wrap, one amber dropper bottle, a few fresh centella leaves, soft morning window light from the left, gentle long shadows. Calm, airy, trustworthy, like the counter of a careful small boutique. Leave the left 40% of the frame mostly empty for the wordmark.\n\nBRAND FIDELITY: Surface and air tones around #FBF7F3 and #F2E8E1, leaves and one ribbon in #2F5D50, a small rosé tissue-paper accent in #E8A7A0. Place the Lacrê wordmark in #2F5D50 in the left empty area, vertically centered.\n\nBRAND AND LEGAL CLEANUP: Remove or blur every third-party brand name, logo or Korean text on the packaging. No prices, no promotional badges, no claims like \"cura\" or \"trata\". No people.\n\nQUALITY CONTROL: Keep the bottom-left 180x180px zone free (profile avatar overlap on Facebook). Realistic packaging edges and plastic reflections, no melted text. Format: 1640x624px (820:312), JPG high quality."
+      },
+      {
+        "tipo": "capa_loja",
+        "descricao": "capa/banner hero fixo da home da loja (desktop), com área para título e botão",
+        "prompt": "REFERENCE HIERARCHY: Lacrê wordmark and palette are the brand anchors. Product appearance must stay generic (sealed cartons, amber ampoule bottle) with no readable third-party brand. This text overrides attached photos for layout.\n\nART DIRECTION: Wide editorial photograph of a bathroom shelf in soft daylight: a sealed carton being opened by a woman's hand with natural nails (only the hand visible), shrink wrap catching the light, an amber dropper ampoule beside it, a folded cotton towel and a small ceramic dish. The feeling is the small ritual of opening something you trust. Right half holds the scene; left half is clean wall in porcelain tone for headline and button.\n\nBRAND FIDELITY: Wall and towel #FBF7F3 / #F2E8E1, ceramic dish and a sprig of centella in #2F5D50, a rosé tissue paper peeking from the box in #E8A7A0. Warm but not yellow white balance.\n\nBRAND AND LEGAL CLEANUP: No readable logos or Korean text on packages, no medical claims, no before-and-after, no visible face.\n\nQUALITY CONTROL: Keep the left 45% free of objects for text. Hands anatomically correct (five fingers), realistic plastic film. Format: 1920x600px, JPG."
+      }
+    ]
+  },
+  "colecoes": [
+    {
+      "handle": "rotina-centella",
+      "titulo": "Rotina Centella",
+      "descricao_html": "<p>A linha mais procurada do skincare coreano, original e lacrada, para montar sua rotina passo a passo.</p>"
+    },
+    {
+      "handle": "kits-e-presentes",
+      "titulo": "Kits e Presentes",
+      "descricao_html": "<p>Kits montados à mão, embalados para presente, com produtos originais e lacrados.</p>"
+    },
+    {
+      "handle": "perfumes-arabes-lacrados",
+      "titulo": "Perfumes Árabes Lacrados",
+      "descricao_html": "<p>Frascos inteiros, lacrados de fábrica, com nota fiscal. Sem fracionamento.</p>"
+    }
+  ],
+  "produtos": [
+    {
+      "handle": "ampola-centella-55ml",
+      "titulo": "SKIN1004 Ampola Madagascar Centella 55ml",
+      "tipo": "Ampola facial",
+      "tags": [
+        "centella",
+        "pele sensível",
+        "mais vendido"
+      ],
+      "colecao": "rotina-centella",
+      "preco": "169.90",
+      "de": "199.90",
+      "sku": "LC-01",
+      "status": "active",
+      "descricao_html": "<p>A ampola de centella mais anunciada pelas lojas de skincare coreano do Brasil, entregue <strong>original, lacrada e com nota fiscal</strong>.</p><ul><li>Textura leve, absorve rápido e não deixa a pele pegajosa</li><li>Ajuda a acalmar a aparência de vermelhidão e deixa a pele com sensação de conforto</li><li>Frasco de 55ml com conta-gotas</li><li>Foto da validade enviada antes do despacho</li></ul><p>Faça o teste de toque no antebraço antes do primeiro uso.</p>",
+      "seo_titulo": "SKIN1004 Ampola Centella 55ml Original e Lacrada | Lacrê",
+      "seo_descricao": "Ampola Madagascar Centella SKIN1004 55ml original, lacrada e com nota fiscal. Frete grátis acima de R$ 299.",
+      "pdp": {
+        "eyebrow": "Mais vendido · Rotina Centella",
+        "lede": "O passo que mais aparece nas rotinas coreanas, chegando lacrado na sua casa.",
+        "proof": "",
+        "season": "Preço de lançamento da loja"
+      },
+      "imagens": []
+    },
+    {
+      "handle": "espuma-limpeza-centella-125ml",
+      "titulo": "SKIN1004 Espuma de Limpeza Centella 125ml",
+      "tipo": "Limpador facial",
+      "tags": [
+        "centella",
+        "limpeza"
+      ],
+      "colecao": "rotina-centella",
+      "preco": "149.90",
+      "de": "169.90",
+      "sku": "LC-02",
+      "status": "active",
+      "descricao_html": "<p>O primeiro passo da rotina: limpeza suave com espuma cremosa. <strong>Original, lacrada e com nota fiscal.</strong></p><ul><li>Limpa sem deixar a sensação de pele repuxada</li><li>Combina com a Ampola Centella</li><li>Tubo de 125ml</li></ul>",
+      "seo_titulo": "SKIN1004 Espuma de Limpeza Centella 125ml Original | Lacrê",
+      "seo_descricao": "Espuma de limpeza facial Centella SKIN1004 125ml, original e lacrada, com nota fiscal.",
+      "pdp": {
+        "eyebrow": "Passo 1 · Limpeza",
+        "lede": "Toda rotina começa por uma limpeza que respeita a pele.",
+        "proof": "",
+        "season": "Leve junto com a ampola e economize no kit"
+      },
+      "imagens": []
+    },
+    {
+      "handle": "creme-calmante-centella-75ml",
+      "titulo": "SKIN1004 Creme Calmante Centella 75ml",
+      "tipo": "Creme facial",
+      "tags": [
+        "centella",
+        "hidratação"
+      ],
+      "colecao": "rotina-centella",
+      "preco": "179.90",
+      "de": "189.90",
+      "sku": "LC-03",
+      "status": "active",
+      "descricao_html": "<p>O último passo para selar a hidratação. <strong>Original, lacrado e com nota fiscal.</strong></p><ul><li>Hidratação leve, toque aveludado</li><li>Ajuda a deixar a pele com aspecto mais uniforme e confortável</li><li>Pote de 75ml</li></ul>",
+      "seo_titulo": "SKIN1004 Creme Calmante Centella 75ml Original | Lacrê",
+      "seo_descricao": "Creme calmante Centella SKIN1004 75ml original e lacrado com nota fiscal. Frete grátis acima de R$ 299.",
+      "pdp": {
+        "eyebrow": "Passo 3 · Hidratação",
+        "lede": "Fecha a rotina e deixa a pele confortável o dia todo.",
+        "proof": "",
+        "season": "Melhor preço dentro do Kit Rotina"
+      },
+      "imagens": []
+    },
+    {
+      "handle": "kit-rotina-centella-3-passos",
+      "titulo": "Kit Rotina Centella 3 Passos (espuma + ampola + creme)",
+      "tipo": "Kit de skincare",
+      "tags": [
+        "kit",
+        "presente",
+        "rotina"
+      ],
+      "colecao": "kits-e-presentes",
+      "preco": "429.90",
+      "de": "499.70",
+      "sku": "LC-K1",
+      "status": "active",
+      "descricao_html": "<p>A rotina completa em 3 passos, montada e embalada para presente. <strong>Os 3 produtos originais, lacrados e com nota fiscal.</strong></p><ul><li>Espuma de Limpeza Centella 125ml</li><li>Ampola Madagascar Centella 55ml</li><li>Creme Calmante Centella 75ml</li><li>Caixa de presente, papel de seda e cartão escrito à mão</li><li>Frete grátis</li></ul><p>Economia de R$ 69,80 em relação à compra separada.</p>",
+      "seo_titulo": "Kit Rotina Centella SKIN1004 3 Passos Original | Lacrê",
+      "seo_descricao": "Kit skincare coreano Centella em 3 passos: espuma, ampola e creme SKIN1004 originais e lacrados, embalado para presente.",
+      "pdp": {
+        "eyebrow": "Kit presente · Frete grátis",
+        "lede": "Para quem quer começar a rotina coreana do jeito certo, ou presentear quem quer.",
+        "proof": "",
+        "season": "Kit de lançamento com R$ 69,80 de economia"
+      },
+      "imagens": []
+    },
+    {
+      "handle": "mascara-facial-centella-1un",
+      "titulo": "SKIN1004 Máscara Facial de Ampola Centella 25ml (1 unidade)",
+      "tipo": "Máscara facial",
+      "tags": [
+        "centella",
+        "máscara"
+      ],
+      "colecao": "rotina-centella",
+      "preco": "24.90",
+      "de": "29.90",
+      "sku": "LC-04",
+      "status": "active",
+      "descricao_html": "<p>Máscara de tecido embebida em ampola de centella, para um momento de cuidado extra. <strong>Original e lacrada.</strong></p><ul><li>Uso único, 15 a 20 minutos</li><li>Deixa a pele com sensação de frescor</li></ul>",
+      "seo_titulo": "SKIN1004 Máscara Facial Centella 25ml Original | Lacrê",
+      "seo_descricao": "Máscara facial de ampola Centella SKIN1004 25ml, original e lacrada.",
+      "pdp": {
+        "eyebrow": "Mimo extra",
+        "lede": "Um ritual de 15 minutos para fechar o dia.",
+        "proof": "",
+        "season": "Adicione ao pedido por R$ 24,90"
+      },
+      "imagens": []
+    },
+    {
+      "handle": "caixinha-presente-glow",
+      "titulo": "Caixinha Presente Glow (3 itens originais selecionados)",
+      "tipo": "Kit presente",
+      "tags": [
+        "presente",
+        "kit",
+        "edição limitada"
+      ],
+      "colecao": "kits-e-presentes",
+      "preco": "119.90",
+      "de": "149.90",
+      "sku": "LC-K2",
+      "status": "active",
+      "descricao_html": "<p>Uma caixinha montada à mão com 3 itens de skincare e beleza <strong>originais e lacrados</strong>, escolhidos por nós. Edição limitada: os itens mudam conforme o estoque e são listados antes do envio.</p><ul><li>3 produtos em tamanho normal, dentro da validade</li><li>Caixa, papel de seda e cartão para presente</li><li>Lista dos itens enviada por WhatsApp antes do despacho</li></ul>",
+      "seo_titulo": "Caixinha Presente Skincare Original | Lacrê",
+      "seo_descricao": "Kit presente de skincare com 3 itens originais e lacrados, montado à mão e embalado para presente.",
+      "pdp": {
+        "eyebrow": "Presente pronto",
+        "lede": "Para quando você quer acertar no presente sem saber a rotina dela.",
+        "proof": "",
+        "season": "Edição limitada do mês"
+      },
+      "imagens": []
+    },
+    {
+      "handle": "perfume-arabe-yara-100ml",
+      "titulo": "Lattafa Yara Eau de Parfum 100ml (lacrado)",
+      "tipo": "Perfume",
+      "tags": [
+        "perfume árabe",
+        "lacrado"
+      ],
+      "colecao": "perfumes-arabes-lacrados",
+      "preco": "219.90",
+      "de": "249.90",
+      "sku": "LP-01",
+      "status": "draft",
+      "descricao_html": "<p>O perfume árabe feminino mais citado no Brasil, em <strong>frasco inteiro de 100ml, lacrado de fábrica e com nota fiscal</strong>. A Lacrê não fraciona perfumes.</p><ul><li>Eau de Parfum 100ml</li><li>Envio por transportadora que aceita perfume lacrado</li></ul>",
+      "seo_titulo": "Lattafa Yara EDP 100ml Original e Lacrado | Lacrê",
+      "seo_descricao": "Perfume árabe Lattafa Yara 100ml original, lacrado de fábrica, com nota fiscal. Sem decant.",
+      "pdp": {
+        "eyebrow": "Perfumes árabes · Fase 2",
+        "lede": "O frasco inteiro, lacrado, do jeito que saiu da fábrica.",
+        "proof": "",
+        "season": "Chega na fase 2 da loja"
+      },
+      "imagens": []
+    }
+  ],
+  "addons": [
+    {
+      "handle": "mascara-facial-centella-1un",
+      "titulo": "SKIN1004 Máscara Facial de Ampola Centella 25ml",
+      "preco": "24.90",
+      "de": "29.90",
+      "sku": "LC-04"
+    },
+    {
+      "handle": "embalagem-presente-cartao",
+      "titulo": "Embalagem de presente com cartão escrito à mão",
+      "preco": "9.90",
+      "sku": "LC-A1"
+    },
+    {
+      "handle": "espuma-limpeza-centella-125ml",
+      "titulo": "SKIN1004 Espuma de Limpeza Centella 125ml",
+      "preco": "149.90",
+      "de": "169.90",
+      "sku": "LC-02"
+    }
+  ],
+  "bump_pdp": {
+    "handle": "mascara-facial-centella-1un"
+  },
+  "paginas": [
+    {
+      "handle": "contact",
+      "titulo": "Contato",
+      "corpo_html": "<p>Fale com a Lacrê pelo WhatsApp (seg a sex, 9h às 18h) ou pelo e-mail informado no rodapé. Respondemos em até 1 dia útil.</p><p>CNPJ, endereço e telefone da empresa ficam no rodapé de todas as páginas.</p>"
+    },
+    {
+      "handle": "shipping-policy",
+      "titulo": "Frete e entrega",
+      "corpo_html": "<p>Enviamos para todo o Brasil. O pedido é despachado em até 2 dias úteis após a confirmação do pagamento, com código de rastreio.</p><p><strong>Frete grátis acima de R$ 299</strong> (padrão observado nas lojas do setor: R$ 299,99 a R$ 300). Antes de despachar, enviamos uma foto do produto embalado com a validade aparecendo.</p><p>Perfumes são enviados somente por transportadora que aceita perfume lacrado de fábrica.</p>"
+    },
+    {
+      "handle": "refund-policy",
+      "titulo": "Trocas e devoluções",
+      "corpo_html": "<p>Você pode desistir da compra em até <strong>7 dias</strong> após receber o pedido, sem precisar justificar (art. 49 do Código de Defesa do Consumidor). Devolvemos o valor integral, frete incluso.</p><p>Produtos com defeito, avaria no transporte ou fora da validade são trocados ou reembolsados em até 30 dias. Produtos já utilizados serão analisados caso a caso.</p><p>Para solicitar, fale conosco pelo WhatsApp com o número do pedido.</p>"
+    },
+    {
+      "handle": "privacy-policy",
+      "titulo": "Privacidade",
+      "corpo_html": "<p>Usamos seus dados (nome, contato, endereço, CPF) apenas para processar o pedido, emitir nota fiscal e entregar. Não vendemos nem compartilhamos sua lista de contato. Você só entra no nosso grupo ou lista de WhatsApp se pedir, e pode sair quando quiser (LGPD, Lei 13.709/2018).</p>"
+    },
+    {
+      "handle": "terms-of-service",
+      "titulo": "Termos de uso",
+      "corpo_html": "<p>A Lacrê revende produtos originais, lacrados, regularizados na Anvisa e comprados de distribuidores com nota fiscal. Não vendemos réplicas, amostras grátis nem perfumes fracionados. Cosméticos não substituem tratamento médico: em caso de reação, suspenda o uso e procure um profissional de saúde.</p>"
+    }
+  ],
+  "menu": [
+    {
+      "tipo": "frontpage",
+      "titulo": "Home"
+    },
+    {
+      "tipo": "collection",
+      "titulo": "Rotina Centella",
+      "handle": "rotina-centella"
+    },
+    {
+      "tipo": "collection",
+      "titulo": "Kits e Presentes",
+      "handle": "kits-e-presentes"
+    },
+    {
+      "tipo": "collection",
+      "titulo": "Perfumes Árabes Lacrados",
+      "handle": "perfumes-arabes-lacrados"
+    }
+  ],
+  "tema": {
+    "settings": {}
+  },
+  "imagens_pdp": {
+    "fonte": "auditoria_carrossel_concorrentes",
+    "concorrentes_auditados": [
+      {
+        "loja": "Jini Cosméticos",
+        "dominio": "jinicosmeticos.com.br",
+        "n_imagens": 4,
+        "observacao": "3 a 4 fotos por produto: packshot com caixa, frasco aberto, textura/lifestyle"
+      },
+      {
+        "loja": "KS Cosméticos",
+        "dominio": "kscosmeticos.com.br",
+        "observacao": "packshot em fundo neutro + banners editoriais da marca na descrição (galeria não exposta ao navegador)"
+      },
+      {
+        "produto_handle": "ampola-centella-55ml",
+        "concorrente": "Jini Cosméticos",
+        "dominio": "jinicosmeticos.com.br",
+        "produto_concorrente_handle": "skin1004-ampola-madagascar-centella-55ml",
+        "url_pdp": "https://jinicosmeticos.com.br/produtos/skin1004-ampola-madagascar-centella-55ml/",
+        "observacao": "campeão de anúncios da linha Centella"
+      },
+      {
+        "produto_handle": "espuma-limpeza-centella-125ml",
+        "concorrente": "Jini Cosméticos",
+        "dominio": "jinicosmeticos.com.br",
+        "produto_concorrente_handle": "skin1004-espuma-de-limpeza-facial-centella-madagascar-125ml",
+        "url_pdp": "https://jinicosmeticos.com.br/produtos/skin1004-espuma-de-limpeza-facial-centella-madagascar-125ml/"
+      },
+      {
+        "produto_handle": "creme-calmante-centella-75ml",
+        "concorrente": "Jini Cosméticos",
+        "dominio": "jinicosmeticos.com.br",
+        "produto_concorrente_handle": "skin1004-creme-calmante-centella-madagascar-75ml",
+        "url_pdp": "https://jinicosmeticos.com.br/produtos/skin1004-creme-calmante-centella-madagascar-75ml/"
+      },
+      {
+        "produto_handle": "kit-rotina-centella-3-passos",
+        "concorrente": "Jini Cosméticos",
+        "dominio": "jinicosmeticos.com.br",
+        "produto_concorrente_handle": "skin1004-kit-de-viagem-centella-com-5-miniaturas-l7kbd",
+        "url_pdp": "https://jinicosmeticos.com.br/produtos/skin1004-kit-de-viagem-centella-com-5-miniaturas-l7kbd/",
+        "observacao": "kit da mesma linha Centella na Jini (a PDP do kit da KS não expôs a galeria ao navegador)"
+      },
+      {
+        "produto_handle": "mascara-facial-centella-1un",
+        "concorrente": "Jini Cosméticos",
+        "dominio": "jinicosmeticos.com.br",
+        "produto_concorrente_handle": "skin1004-mascara-de-ampola-de-gel-aquoso-centella-25ml-x5",
+        "url_pdp": "https://jinicosmeticos.com.br/produtos/skin1004-mascara-de-ampola-de-gel-aquoso-centella-25ml-x5/"
+      },
+      {
+        "produto_handle": "caixinha-presente-glow",
+        "concorrente": "Jini Cosméticos",
+        "dominio": "jinicosmeticos.com.br",
+        "produto_concorrente_handle": "medicube-toner-pads-zero-poros-2-0-70pad-lke4r",
+        "url_pdp": "https://jinicosmeticos.com.br/produtos/medicube-toner-pads-zero-poros-2-0-70pad-lke4r/",
+        "observacao": "item da seção Kits para Presente da Jini, referência de cena de presente (não é o mesmo produto)"
+      },
+      {
+        "produto_handle": "perfume-arabe-yara-100ml",
+        "concorrente": "Duzan Parfum",
+        "dominio": "duzan.com.br",
+        "produto_concorrente_handle": "layali-mahra-100-ml-1kwai",
+        "url_pdp": "https://duzan.com.br/produtos/layali-mahra-100-ml-1kwai/",
+        "observacao": "perfume árabe lacrado 100ml da mesma categoria (não é o Yara): referência de cena, nunca de produto"
+      }
+    ],
+    "faixa_nicho": {
+      "min": 1,
+      "max": 4
+    },
+    "achado": "Os concorrentes medidos usam só 1 a 4 fotos por produto e nenhum mostra o produto lacrado com a validade visível nem a nota fiscal: é a dúvida principal da cliente (original ou falso?) e vira a foto 2 da galeria da Lacrê.",
+    "sequencia": [
+      {
+        "posicao": 0,
+        "tipo": "banner_home",
+        "status": "nova",
+        "formato": "banner_desktop",
+        "descricao": "hero da home, mão abrindo caixa lacrada na bancada do banheiro",
+        "referencia_cena_arquivo": null,
+        "prompt": "CONTEXTO: fotografia comercial de e-commerce brasileiro de skincare, banner de home.\n\nREFERÊNCIA A ANEXAR: CENA = nenhuma (usar a capa da loja da identidade). PRODUTO = REFERÊNCIA PENDENTE até a primeira compra de estoque ser fotografada.\n\nA PERSONA: mulher brasileira de 25 a 34 anos, só as mãos aparecem, unhas naturais curtas, pulseira fina.\n\nA CENA: bancada de banheiro clara, luz de janela lateral, mão rompendo o plástico de uma caixa lacrada, ampola âmbar ao lado.\n\nMUNDO DA MARCA: tons porcelana #FBF7F3, verde #2F5D50 num raminho de centella, papel de seda rosé #E8A7A0.\n\nZONA DE TEXTO: terço esquerdo livre para o título \"Original, lacrado e com nota\" e o botão.\n\nFOTORREALISMO + FORMATO: aparência de foto real de celular bom, sem logos legíveis de terceiros, 1920x1080px."
+      },
+      {
+        "posicao": 0,
+        "tipo": "banner_home",
+        "status": "nova",
+        "formato": "banner_mobile",
+        "descricao": "mesmo hero recomposto na vertical",
+        "referencia_cena_arquivo": null,
+        "prompt": "CONTEXTO: mesmo banner da home recomposto para celular.\n\nREFERÊNCIA A ANEXAR: a versão desktop gerada, como referência de cena.\n\nA PERSONA: as mesmas mãos.\n\nA CENA: enquadramento vertical, caixa e ampola no terço inferior.\n\nMUNDO DA MARCA: mesma paleta.\n\nZONA DE TEXTO: metade superior livre para título e botão.\n\nFOTORREALISMO + FORMATO: 1080x1350px, não é o desktop cortado."
+      },
+      {
+        "posicao": 1,
+        "tipo": "still_produto",
+        "status": "nova",
+        "produto_handle": "ampola-centella-55ml",
+        "descricao": "packshot do SKIN1004 Ampola Madagascar Centella 55ml ao lado da caixa ainda lacrada",
+        "referencia_cena_arquivo": null,
+        "prompt": "REFERÊNCIA A ANEXAR: CENA = Referencia de imagens - cena e prompt/ampola-centella-55ml/carrossel-concorrente/referencia-01.* (só composição e luz). PRODUTO = REFERÊNCIA PENDENTE até a Lacrê fotografar o SKIN1004 Ampola Madagascar Centella 55ml comprado do distribuidor; nunca gerar o produto sem foto real.\n\nA MULHER/O AVATAR: sem pessoa: produto sozinho.\n\nA CENA: O produto em pé, a caixa original ao lado ainda no plástico transparente, os dois centralizados. Câmera frontal levemente acima, lente 50mm, luz de janela suave pela esquerda, sombra curta e macia. O rótulo do produto fica legível como na foto real, sem inventar texto.\n\nMUNDO DA MARCA: superfície de pedra clara em tom porcelana #FBF7F3, fundo areia rosada #F2E8E1, um raminho de centella ou fita em verde #2F5D50 e um toque de papel de seda rosé #E8A7A0. Clima calmo, limpo, de boutique cuidadosa.\n\nFOTORREALISMO + FORMATO: aparência de fotografia comercial real (textura do plástico do lacre, reflexo verdadeiro no vidro), sem aspecto de render, sem logos de terceiros além do rótulo do próprio produto. Quadrado 1:1, 1080x1080px."
+      },
+      {
+        "posicao": 2,
+        "tipo": "confianca",
+        "status": "nova",
+        "produto_handle": "ampola-centella-55ml",
+        "descricao": "caixa lacrada com a validade visível e a nota fiscal dobrada ao lado (o diferencial da Lacrê)",
+        "referencia_cena_arquivo": null,
+        "prompt": "REFERÊNCIA A ANEXAR: CENA = Referencia de imagens - cena e prompt/ampola-centella-55ml/carrossel-concorrente/referencia-01.* (só composição e luz). PRODUTO = REFERÊNCIA PENDENTE até a Lacrê fotografar o SKIN1004 Ampola Madagascar Centella 55ml comprado do distribuidor; nunca gerar o produto sem foto real.\n\nA MULHER/O AVATAR: nenhuma pessoa, ou só a mão de uma mulher brasileira de 25 a 34 anos com unhas naturais curtas segurando a caixa, sem rosto.\n\nA CENA: A caixa do SKIN1004 Ampola Madagascar Centella 55ml ainda lacrada, girada para mostrar a data de validade impressa em close, e uma nota fiscal dobrada encostada na caixa (sem dados legíveis de pessoas). Câmera frontal levemente acima, lente 50mm, luz de janela suave pela esquerda, sombra curta e macia. O rótulo do produto fica legível como na foto real, sem inventar texto.\n\nMUNDO DA MARCA: superfície de pedra clara em tom porcelana #FBF7F3, fundo areia rosada #F2E8E1, um raminho de centella ou fita em verde #2F5D50 e um toque de papel de seda rosé #E8A7A0. Clima calmo, limpo, de boutique cuidadosa.\n\nFOTORREALISMO + FORMATO: aparência de fotografia comercial real (textura do plástico do lacre, reflexo verdadeiro no vidro), sem aspecto de render, sem logos de terceiros além do rótulo do próprio produto. Quadrado 1:1, 1080x1080px."
+      },
+      {
+        "posicao": 1,
+        "tipo": "still_produto",
+        "status": "nova",
+        "produto_handle": "espuma-limpeza-centella-125ml",
+        "descricao": "packshot do SKIN1004 Espuma de Limpeza Centella 125ml ao lado da caixa ainda lacrada",
+        "referencia_cena_arquivo": null,
+        "prompt": "REFERÊNCIA A ANEXAR: CENA = Referencia de imagens - cena e prompt/espuma-limpeza-centella-125ml/carrossel-concorrente/referencia-01.* (só composição e luz). PRODUTO = REFERÊNCIA PENDENTE até a Lacrê fotografar o SKIN1004 Espuma de Limpeza Centella 125ml comprado do distribuidor; nunca gerar o produto sem foto real.\n\nA MULHER/O AVATAR: sem pessoa: produto sozinho.\n\nA CENA: O produto em pé, a caixa original ao lado ainda no plástico transparente, os dois centralizados. Câmera frontal levemente acima, lente 50mm, luz de janela suave pela esquerda, sombra curta e macia. O rótulo do produto fica legível como na foto real, sem inventar texto.\n\nMUNDO DA MARCA: superfície de pedra clara em tom porcelana #FBF7F3, fundo areia rosada #F2E8E1, um raminho de centella ou fita em verde #2F5D50 e um toque de papel de seda rosé #E8A7A0. Clima calmo, limpo, de boutique cuidadosa.\n\nFOTORREALISMO + FORMATO: aparência de fotografia comercial real (textura do plástico do lacre, reflexo verdadeiro no vidro), sem aspecto de render, sem logos de terceiros além do rótulo do próprio produto. Quadrado 1:1, 1080x1080px."
+      },
+      {
+        "posicao": 2,
+        "tipo": "confianca",
+        "status": "nova",
+        "produto_handle": "espuma-limpeza-centella-125ml",
+        "descricao": "caixa lacrada com a validade visível e a nota fiscal dobrada ao lado (o diferencial da Lacrê)",
+        "referencia_cena_arquivo": null,
+        "prompt": "REFERÊNCIA A ANEXAR: CENA = Referencia de imagens - cena e prompt/espuma-limpeza-centella-125ml/carrossel-concorrente/referencia-01.* (só composição e luz). PRODUTO = REFERÊNCIA PENDENTE até a Lacrê fotografar o SKIN1004 Espuma de Limpeza Centella 125ml comprado do distribuidor; nunca gerar o produto sem foto real.\n\nA MULHER/O AVATAR: nenhuma pessoa, ou só a mão de uma mulher brasileira de 25 a 34 anos com unhas naturais curtas segurando a caixa, sem rosto.\n\nA CENA: A caixa do SKIN1004 Espuma de Limpeza Centella 125ml ainda lacrada, girada para mostrar a data de validade impressa em close, e uma nota fiscal dobrada encostada na caixa (sem dados legíveis de pessoas). Câmera frontal levemente acima, lente 50mm, luz de janela suave pela esquerda, sombra curta e macia. O rótulo do produto fica legível como na foto real, sem inventar texto.\n\nMUNDO DA MARCA: superfície de pedra clara em tom porcelana #FBF7F3, fundo areia rosada #F2E8E1, um raminho de centella ou fita em verde #2F5D50 e um toque de papel de seda rosé #E8A7A0. Clima calmo, limpo, de boutique cuidadosa.\n\nFOTORREALISMO + FORMATO: aparência de fotografia comercial real (textura do plástico do lacre, reflexo verdadeiro no vidro), sem aspecto de render, sem logos de terceiros além do rótulo do próprio produto. Quadrado 1:1, 1080x1080px."
+      },
+      {
+        "posicao": 1,
+        "tipo": "still_produto",
+        "status": "nova",
+        "produto_handle": "creme-calmante-centella-75ml",
+        "descricao": "packshot do SKIN1004 Creme Calmante Centella 75ml ao lado da caixa ainda lacrada",
+        "referencia_cena_arquivo": null,
+        "prompt": "REFERÊNCIA A ANEXAR: CENA = Referencia de imagens - cena e prompt/creme-calmante-centella-75ml/carrossel-concorrente/referencia-01.* (só composição e luz). PRODUTO = REFERÊNCIA PENDENTE até a Lacrê fotografar o SKIN1004 Creme Calmante Centella 75ml comprado do distribuidor; nunca gerar o produto sem foto real.\n\nA MULHER/O AVATAR: sem pessoa: produto sozinho.\n\nA CENA: O produto em pé, a caixa original ao lado ainda no plástico transparente, os dois centralizados. Câmera frontal levemente acima, lente 50mm, luz de janela suave pela esquerda, sombra curta e macia. O rótulo do produto fica legível como na foto real, sem inventar texto.\n\nMUNDO DA MARCA: superfície de pedra clara em tom porcelana #FBF7F3, fundo areia rosada #F2E8E1, um raminho de centella ou fita em verde #2F5D50 e um toque de papel de seda rosé #E8A7A0. Clima calmo, limpo, de boutique cuidadosa.\n\nFOTORREALISMO + FORMATO: aparência de fotografia comercial real (textura do plástico do lacre, reflexo verdadeiro no vidro), sem aspecto de render, sem logos de terceiros além do rótulo do próprio produto. Quadrado 1:1, 1080x1080px."
+      },
+      {
+        "posicao": 2,
+        "tipo": "confianca",
+        "status": "nova",
+        "produto_handle": "creme-calmante-centella-75ml",
+        "descricao": "caixa lacrada com a validade visível e a nota fiscal dobrada ao lado (o diferencial da Lacrê)",
+        "referencia_cena_arquivo": null,
+        "prompt": "REFERÊNCIA A ANEXAR: CENA = Referencia de imagens - cena e prompt/creme-calmante-centella-75ml/carrossel-concorrente/referencia-01.* (só composição e luz). PRODUTO = REFERÊNCIA PENDENTE até a Lacrê fotografar o SKIN1004 Creme Calmante Centella 75ml comprado do distribuidor; nunca gerar o produto sem foto real.\n\nA MULHER/O AVATAR: nenhuma pessoa, ou só a mão de uma mulher brasileira de 25 a 34 anos com unhas naturais curtas segurando a caixa, sem rosto.\n\nA CENA: A caixa do SKIN1004 Creme Calmante Centella 75ml ainda lacrada, girada para mostrar a data de validade impressa em close, e uma nota fiscal dobrada encostada na caixa (sem dados legíveis de pessoas). Câmera frontal levemente acima, lente 50mm, luz de janela suave pela esquerda, sombra curta e macia. O rótulo do produto fica legível como na foto real, sem inventar texto.\n\nMUNDO DA MARCA: superfície de pedra clara em tom porcelana #FBF7F3, fundo areia rosada #F2E8E1, um raminho de centella ou fita em verde #2F5D50 e um toque de papel de seda rosé #E8A7A0. Clima calmo, limpo, de boutique cuidadosa.\n\nFOTORREALISMO + FORMATO: aparência de fotografia comercial real (textura do plástico do lacre, reflexo verdadeiro no vidro), sem aspecto de render, sem logos de terceiros além do rótulo do próprio produto. Quadrado 1:1, 1080x1080px."
+      },
+      {
+        "posicao": 1,
+        "tipo": "still_produto",
+        "status": "nova",
+        "produto_handle": "kit-rotina-centella-3-passos",
+        "descricao": "packshot do Kit Rotina Centella 3 Passos (espuma + ampola + creme) ao lado da caixa ainda lacrada",
+        "referencia_cena_arquivo": null,
+        "prompt": "REFERÊNCIA A ANEXAR: CENA = Referencia de imagens - cena e prompt/kit-rotina-centella-3-passos/carrossel-concorrente/referencia-01.* (só composição e luz). PRODUTO = REFERÊNCIA PENDENTE até a Lacrê fotografar o Kit Rotina Centella 3 Passos (espuma + ampola + creme) comprado do distribuidor; nunca gerar o produto sem foto real.\n\nA MULHER/O AVATAR: sem pessoa: produto sozinho.\n\nA CENA: O produto em pé, a caixa original ao lado ainda no plástico transparente, os dois centralizados. Câmera frontal levemente acima, lente 50mm, luz de janela suave pela esquerda, sombra curta e macia. O rótulo do produto fica legível como na foto real, sem inventar texto.\n\nMUNDO DA MARCA: superfície de pedra clara em tom porcelana #FBF7F3, fundo areia rosada #F2E8E1, um raminho de centella ou fita em verde #2F5D50 e um toque de papel de seda rosé #E8A7A0. Clima calmo, limpo, de boutique cuidadosa.\n\nFOTORREALISMO + FORMATO: aparência de fotografia comercial real (textura do plástico do lacre, reflexo verdadeiro no vidro), sem aspecto de render, sem logos de terceiros além do rótulo do próprio produto. Quadrado 1:1, 1080x1080px."
+      },
+      {
+        "posicao": 2,
+        "tipo": "confianca",
+        "status": "nova",
+        "produto_handle": "kit-rotina-centella-3-passos",
+        "descricao": "caixa lacrada com a validade visível e a nota fiscal dobrada ao lado (o diferencial da Lacrê)",
+        "referencia_cena_arquivo": null,
+        "prompt": "REFERÊNCIA A ANEXAR: CENA = Referencia de imagens - cena e prompt/kit-rotina-centella-3-passos/carrossel-concorrente/referencia-01.* (só composição e luz). PRODUTO = REFERÊNCIA PENDENTE até a Lacrê fotografar o Kit Rotina Centella 3 Passos (espuma + ampola + creme) comprado do distribuidor; nunca gerar o produto sem foto real.\n\nA MULHER/O AVATAR: nenhuma pessoa, ou só a mão de uma mulher brasileira de 25 a 34 anos com unhas naturais curtas segurando a caixa, sem rosto.\n\nA CENA: A caixa do Kit Rotina Centella 3 Passos (espuma + ampola + creme) ainda lacrada, girada para mostrar a data de validade impressa em close, e uma nota fiscal dobrada encostada na caixa (sem dados legíveis de pessoas). Câmera frontal levemente acima, lente 50mm, luz de janela suave pela esquerda, sombra curta e macia. O rótulo do produto fica legível como na foto real, sem inventar texto.\n\nMUNDO DA MARCA: superfície de pedra clara em tom porcelana #FBF7F3, fundo areia rosada #F2E8E1, um raminho de centella ou fita em verde #2F5D50 e um toque de papel de seda rosé #E8A7A0. Clima calmo, limpo, de boutique cuidadosa.\n\nFOTORREALISMO + FORMATO: aparência de fotografia comercial real (textura do plástico do lacre, reflexo verdadeiro no vidro), sem aspecto de render, sem logos de terceiros além do rótulo do próprio produto. Quadrado 1:1, 1080x1080px."
+      },
+      {
+        "posicao": 1,
+        "tipo": "still_produto",
+        "status": "nova",
+        "produto_handle": "mascara-facial-centella-1un",
+        "descricao": "packshot do SKIN1004 Máscara Facial de Ampola Centella 25ml (1 unidade) ao lado da caixa ainda lacrada",
+        "referencia_cena_arquivo": null,
+        "prompt": "REFERÊNCIA A ANEXAR: CENA = Referencia de imagens - cena e prompt/mascara-facial-centella-1un/carrossel-concorrente/referencia-01.* (só composição e luz). PRODUTO = REFERÊNCIA PENDENTE até a Lacrê fotografar o SKIN1004 Máscara Facial de Ampola Centella 25ml (1 unidade) comprado do distribuidor; nunca gerar o produto sem foto real.\n\nA MULHER/O AVATAR: sem pessoa: produto sozinho.\n\nA CENA: O produto em pé, a caixa original ao lado ainda no plástico transparente, os dois centralizados. Câmera frontal levemente acima, lente 50mm, luz de janela suave pela esquerda, sombra curta e macia. O rótulo do produto fica legível como na foto real, sem inventar texto.\n\nMUNDO DA MARCA: superfície de pedra clara em tom porcelana #FBF7F3, fundo areia rosada #F2E8E1, um raminho de centella ou fita em verde #2F5D50 e um toque de papel de seda rosé #E8A7A0. Clima calmo, limpo, de boutique cuidadosa.\n\nFOTORREALISMO + FORMATO: aparência de fotografia comercial real (textura do plástico do lacre, reflexo verdadeiro no vidro), sem aspecto de render, sem logos de terceiros além do rótulo do próprio produto. Quadrado 1:1, 1080x1080px."
+      },
+      {
+        "posicao": 2,
+        "tipo": "confianca",
+        "status": "nova",
+        "produto_handle": "mascara-facial-centella-1un",
+        "descricao": "caixa lacrada com a validade visível e a nota fiscal dobrada ao lado (o diferencial da Lacrê)",
+        "referencia_cena_arquivo": null,
+        "prompt": "REFERÊNCIA A ANEXAR: CENA = Referencia de imagens - cena e prompt/mascara-facial-centella-1un/carrossel-concorrente/referencia-01.* (só composição e luz). PRODUTO = REFERÊNCIA PENDENTE até a Lacrê fotografar o SKIN1004 Máscara Facial de Ampola Centella 25ml (1 unidade) comprado do distribuidor; nunca gerar o produto sem foto real.\n\nA MULHER/O AVATAR: nenhuma pessoa, ou só a mão de uma mulher brasileira de 25 a 34 anos com unhas naturais curtas segurando a caixa, sem rosto.\n\nA CENA: A caixa do SKIN1004 Máscara Facial de Ampola Centella 25ml (1 unidade) ainda lacrada, girada para mostrar a data de validade impressa em close, e uma nota fiscal dobrada encostada na caixa (sem dados legíveis de pessoas). Câmera frontal levemente acima, lente 50mm, luz de janela suave pela esquerda, sombra curta e macia. O rótulo do produto fica legível como na foto real, sem inventar texto.\n\nMUNDO DA MARCA: superfície de pedra clara em tom porcelana #FBF7F3, fundo areia rosada #F2E8E1, um raminho de centella ou fita em verde #2F5D50 e um toque de papel de seda rosé #E8A7A0. Clima calmo, limpo, de boutique cuidadosa.\n\nFOTORREALISMO + FORMATO: aparência de fotografia comercial real (textura do plástico do lacre, reflexo verdadeiro no vidro), sem aspecto de render, sem logos de terceiros além do rótulo do próprio produto. Quadrado 1:1, 1080x1080px."
+      },
+      {
+        "posicao": 1,
+        "tipo": "still_produto",
+        "status": "nova",
+        "produto_handle": "caixinha-presente-glow",
+        "descricao": "packshot do Caixinha Presente Glow (3 itens originais selecionados) ao lado da caixa ainda lacrada",
+        "referencia_cena_arquivo": null,
+        "prompt": "REFERÊNCIA A ANEXAR: CENA = Referencia de imagens - cena e prompt/caixinha-presente-glow/carrossel-concorrente/referencia-01.* (só composição e luz). PRODUTO = REFERÊNCIA PENDENTE até a Lacrê fotografar o Caixinha Presente Glow (3 itens originais selecionados) comprado do distribuidor; nunca gerar o produto sem foto real.\n\nA MULHER/O AVATAR: sem pessoa: produto sozinho.\n\nA CENA: O produto em pé, a caixa original ao lado ainda no plástico transparente, os dois centralizados. Câmera frontal levemente acima, lente 50mm, luz de janela suave pela esquerda, sombra curta e macia. O rótulo do produto fica legível como na foto real, sem inventar texto.\n\nMUNDO DA MARCA: superfície de pedra clara em tom porcelana #FBF7F3, fundo areia rosada #F2E8E1, um raminho de centella ou fita em verde #2F5D50 e um toque de papel de seda rosé #E8A7A0. Clima calmo, limpo, de boutique cuidadosa.\n\nFOTORREALISMO + FORMATO: aparência de fotografia comercial real (textura do plástico do lacre, reflexo verdadeiro no vidro), sem aspecto de render, sem logos de terceiros além do rótulo do próprio produto. Quadrado 1:1, 1080x1080px."
+      },
+      {
+        "posicao": 2,
+        "tipo": "confianca",
+        "status": "nova",
+        "produto_handle": "caixinha-presente-glow",
+        "descricao": "caixa lacrada com a validade visível e a nota fiscal dobrada ao lado (o diferencial da Lacrê)",
+        "referencia_cena_arquivo": null,
+        "prompt": "REFERÊNCIA A ANEXAR: CENA = Referencia de imagens - cena e prompt/caixinha-presente-glow/carrossel-concorrente/referencia-01.* (só composição e luz). PRODUTO = REFERÊNCIA PENDENTE até a Lacrê fotografar o Caixinha Presente Glow (3 itens originais selecionados) comprado do distribuidor; nunca gerar o produto sem foto real.\n\nA MULHER/O AVATAR: nenhuma pessoa, ou só a mão de uma mulher brasileira de 25 a 34 anos com unhas naturais curtas segurando a caixa, sem rosto.\n\nA CENA: A caixa do Caixinha Presente Glow (3 itens originais selecionados) ainda lacrada, girada para mostrar a data de validade impressa em close, e uma nota fiscal dobrada encostada na caixa (sem dados legíveis de pessoas). Câmera frontal levemente acima, lente 50mm, luz de janela suave pela esquerda, sombra curta e macia. O rótulo do produto fica legível como na foto real, sem inventar texto.\n\nMUNDO DA MARCA: superfície de pedra clara em tom porcelana #FBF7F3, fundo areia rosada #F2E8E1, um raminho de centella ou fita em verde #2F5D50 e um toque de papel de seda rosé #E8A7A0. Clima calmo, limpo, de boutique cuidadosa.\n\nFOTORREALISMO + FORMATO: aparência de fotografia comercial real (textura do plástico do lacre, reflexo verdadeiro no vidro), sem aspecto de render, sem logos de terceiros além do rótulo do próprio produto. Quadrado 1:1, 1080x1080px."
+      },
+      {
+        "posicao": 1,
+        "tipo": "still_produto",
+        "status": "nova",
+        "produto_handle": "perfume-arabe-yara-100ml",
+        "descricao": "packshot do Lattafa Yara Eau de Parfum 100ml (lacrado) ao lado da caixa ainda lacrada",
+        "referencia_cena_arquivo": null,
+        "prompt": "REFERÊNCIA A ANEXAR: CENA = Referencia de imagens - cena e prompt/perfume-arabe-yara-100ml/carrossel-concorrente/referencia-01.* (só composição e luz). PRODUTO = REFERÊNCIA PENDENTE até a Lacrê fotografar o Lattafa Yara Eau de Parfum 100ml (lacrado) comprado do distribuidor; nunca gerar o produto sem foto real.\n\nA MULHER/O AVATAR: sem pessoa: produto sozinho.\n\nA CENA: O produto em pé, a caixa original ao lado ainda no plástico transparente, os dois centralizados. Câmera frontal levemente acima, lente 50mm, luz de janela suave pela esquerda, sombra curta e macia. O rótulo do produto fica legível como na foto real, sem inventar texto.\n\nMUNDO DA MARCA: superfície de pedra clara em tom porcelana #FBF7F3, fundo areia rosada #F2E8E1, um raminho de centella ou fita em verde #2F5D50 e um toque de papel de seda rosé #E8A7A0. Clima calmo, limpo, de boutique cuidadosa.\n\nFOTORREALISMO + FORMATO: aparência de fotografia comercial real (textura do plástico do lacre, reflexo verdadeiro no vidro), sem aspecto de render, sem logos de terceiros além do rótulo do próprio produto. Quadrado 1:1, 1080x1080px."
+      },
+      {
+        "posicao": 2,
+        "tipo": "confianca",
+        "status": "nova",
+        "produto_handle": "perfume-arabe-yara-100ml",
+        "descricao": "caixa lacrada com a validade visível e a nota fiscal dobrada ao lado (o diferencial da Lacrê)",
+        "referencia_cena_arquivo": null,
+        "prompt": "REFERÊNCIA A ANEXAR: CENA = Referencia de imagens - cena e prompt/perfume-arabe-yara-100ml/carrossel-concorrente/referencia-01.* (só composição e luz). PRODUTO = REFERÊNCIA PENDENTE até a Lacrê fotografar o Lattafa Yara Eau de Parfum 100ml (lacrado) comprado do distribuidor; nunca gerar o produto sem foto real.\n\nA MULHER/O AVATAR: nenhuma pessoa, ou só a mão de uma mulher brasileira de 25 a 34 anos com unhas naturais curtas segurando a caixa, sem rosto.\n\nA CENA: A caixa do Lattafa Yara Eau de Parfum 100ml (lacrado) ainda lacrada, girada para mostrar a data de validade impressa em close, e uma nota fiscal dobrada encostada na caixa (sem dados legíveis de pessoas). Câmera frontal levemente acima, lente 50mm, luz de janela suave pela esquerda, sombra curta e macia. O rótulo do produto fica legível como na foto real, sem inventar texto.\n\nMUNDO DA MARCA: superfície de pedra clara em tom porcelana #FBF7F3, fundo areia rosada #F2E8E1, um raminho de centella ou fita em verde #2F5D50 e um toque de papel de seda rosé #E8A7A0. Clima calmo, limpo, de boutique cuidadosa.\n\nFOTORREALISMO + FORMATO: aparência de fotografia comercial real (textura do plástico do lacre, reflexo verdadeiro no vidro), sem aspecto de render, sem logos de terceiros além do rótulo do próprio produto. Quadrado 1:1, 1080x1080px."
+      }
+    ],
+    "conferencia_produto": []
+  },
+  "referencias_produtos": [
+    {
+      "product_handle": "ampola-centella-55ml",
+      "product_name": "SKIN1004 Ampola Madagascar Centella 55ml",
+      "competitor": "Jini Cosméticos",
+      "competitor_page": "https://jinicosmeticos.com.br/produtos/skin1004-ampola-madagascar-centella-55ml/",
+      "real_carousel_count": 4,
+      "downloaded_carousel_count": 4,
+      "amostrado": false,
+      "references": [
+        {
+          "position": 1,
+          "type": "Competitor carousel image 1 of 4",
+          "description": "Competitor carousel image 1 of 4, from the Jini Cosméticos PDP.",
+          "reference_file": "Referencia de imagens - cena e prompt/ampola-centella-55ml/carrossel-concorrente/referencia-01.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/3-97d6dc6cfa37f48b5417725566374690-1024-1024.webp",
+          "prompt": "Create one premium e-commerce PDP image for Lacrê. This is image 1 of 4 in the SKIN1004 Ampola Madagascar Centella 55ml carousel (scene: \"Competitor carousel image 1 of 4\").\n\nREFERENCE HIERARCHY\n1. Use the attached competitor scene reference only for composition, camera position, crop, visual rhythm, lighting logic, body pose and product-to-frame ratio.\n2. Use the separately attached SKIN1004 Ampola Madagascar Centella 55ml Product Master photographs as the sole authority for the product itself.\n3. If the two references conflict, the Product Master always wins for every physical product detail.\n\nART DIRECTION\nReproduce the composition, camera framing, crop, lighting direction and mood of the attached competitor reference image (scene: \"Competitor carousel image 1 of 4\", from Jini Cosméticos). Build a premium, confident visual language for Lacrê. The image should feel refined and intentional, never juvenile, overly technical or generic-dropship. Use the Lacrê palette naturally: #2F5D50 as the primary brand color, #FBF7F3 as a clean neutral background, #4C8C6B as a controlled accent (CTAs, highlights), #E8A7A0 only as a small pop of color (never dominating the frame).\n\nPRODUCT FIDELITY\nPreserve the exact SKIN1004 Ampola Madagascar Centella 55ml silhouette, materials, hardware, seams, colors and proportions shown in the separate SKIN1004 Ampola Madagascar Centella 55ml Product Master photographs. Show O passo que mais aparece nas rotinas coreanas, chegando lacrado na sua casa.. Do not add, remove, enlarge or redesign any functional element. Do not invent pockets, closures, certifications, labels, textures, seams or accessories beyond what the Product Master shows. Maintain plausible scale, gravity, tension, material behavior and contact shadows.\n\nBRAND AND LEGAL CLEANUP\nRemove all competitor logos, trademarks, distinctive competitor prints, patches, watermarks and readable brand text from the reference. Do not imitate proprietary artwork, mascots or packaging design. Apply only the approved Lacrê identity when a brand mark is genuinely visible and physically plausible. Do not place promotional copy, prices, reviews or unverified technical claims inside the image.\n\nQUALITY CONTROL\nPhotorealistic commercial photography, natural anatomy, correct fingers/hands when present, realistic material response, accurate reflections, clean color separation, high micro-detail at the focal plane, restrained sharpening, no CGI gloss, no surreal elements and no visual clutter. Deliver a single finished image at 2048 x 2048 px (or 1600 x 2000 px for on-body lifestyle scenes), sRGB, with safe crop margins for mobile and desktop."
+        },
+        {
+          "position": 2,
+          "type": "Competitor carousel image 2 of 4",
+          "description": "Competitor carousel image 2 of 4, from the Jini Cosméticos PDP.",
+          "reference_file": "Referencia de imagens - cena e prompt/ampola-centella-55ml/carrossel-concorrente/referencia-02.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/1-c3ddac85248475f0a117725566370579-1024-1024.webp",
+          "prompt": "Create one premium e-commerce PDP image for Lacrê. This is image 2 of 4 in the SKIN1004 Ampola Madagascar Centella 55ml carousel (scene: \"Competitor carousel image 2 of 4\").\n\nREFERENCE HIERARCHY\n1. Use the attached competitor scene reference only for composition, camera position, crop, visual rhythm, lighting logic, body pose and product-to-frame ratio.\n2. Use the separately attached SKIN1004 Ampola Madagascar Centella 55ml Product Master photographs as the sole authority for the product itself.\n3. If the two references conflict, the Product Master always wins for every physical product detail.\n\nART DIRECTION\nReproduce the composition, camera framing, crop, lighting direction and mood of the attached competitor reference image (scene: \"Competitor carousel image 2 of 4\", from Jini Cosméticos). Build a premium, confident visual language for Lacrê. The image should feel refined and intentional, never juvenile, overly technical or generic-dropship. Use the Lacrê palette naturally: #2F5D50 as the primary brand color, #FBF7F3 as a clean neutral background, #4C8C6B as a controlled accent (CTAs, highlights), #E8A7A0 only as a small pop of color (never dominating the frame).\n\nPRODUCT FIDELITY\nPreserve the exact SKIN1004 Ampola Madagascar Centella 55ml silhouette, materials, hardware, seams, colors and proportions shown in the separate SKIN1004 Ampola Madagascar Centella 55ml Product Master photographs. Show O passo que mais aparece nas rotinas coreanas, chegando lacrado na sua casa.. Do not add, remove, enlarge or redesign any functional element. Do not invent pockets, closures, certifications, labels, textures, seams or accessories beyond what the Product Master shows. Maintain plausible scale, gravity, tension, material behavior and contact shadows.\n\nBRAND AND LEGAL CLEANUP\nRemove all competitor logos, trademarks, distinctive competitor prints, patches, watermarks and readable brand text from the reference. Do not imitate proprietary artwork, mascots or packaging design. Apply only the approved Lacrê identity when a brand mark is genuinely visible and physically plausible. Do not place promotional copy, prices, reviews or unverified technical claims inside the image.\n\nQUALITY CONTROL\nPhotorealistic commercial photography, natural anatomy, correct fingers/hands when present, realistic material response, accurate reflections, clean color separation, high micro-detail at the focal plane, restrained sharpening, no CGI gloss, no surreal elements and no visual clutter. Deliver a single finished image at 2048 x 2048 px (or 1600 x 2000 px for on-body lifestyle scenes), sRGB, with safe crop margins for mobile and desktop."
+        },
+        {
+          "position": 3,
+          "type": "Competitor carousel image 3 of 4",
+          "description": "Competitor carousel image 3 of 4, from the Jini Cosméticos PDP.",
+          "reference_file": "Referencia de imagens - cena e prompt/ampola-centella-55ml/carrossel-concorrente/referencia-03.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/2-f805f464c0b678338617725566375552-1024-1024.webp",
+          "prompt": "Create one premium e-commerce PDP image for Lacrê. This is image 3 of 4 in the SKIN1004 Ampola Madagascar Centella 55ml carousel (scene: \"Competitor carousel image 3 of 4\").\n\nREFERENCE HIERARCHY\n1. Use the attached competitor scene reference only for composition, camera position, crop, visual rhythm, lighting logic, body pose and product-to-frame ratio.\n2. Use the separately attached SKIN1004 Ampola Madagascar Centella 55ml Product Master photographs as the sole authority for the product itself.\n3. If the two references conflict, the Product Master always wins for every physical product detail.\n\nART DIRECTION\nReproduce the composition, camera framing, crop, lighting direction and mood of the attached competitor reference image (scene: \"Competitor carousel image 3 of 4\", from Jini Cosméticos). Build a premium, confident visual language for Lacrê. The image should feel refined and intentional, never juvenile, overly technical or generic-dropship. Use the Lacrê palette naturally: #2F5D50 as the primary brand color, #FBF7F3 as a clean neutral background, #4C8C6B as a controlled accent (CTAs, highlights), #E8A7A0 only as a small pop of color (never dominating the frame).\n\nPRODUCT FIDELITY\nPreserve the exact SKIN1004 Ampola Madagascar Centella 55ml silhouette, materials, hardware, seams, colors and proportions shown in the separate SKIN1004 Ampola Madagascar Centella 55ml Product Master photographs. Show O passo que mais aparece nas rotinas coreanas, chegando lacrado na sua casa.. Do not add, remove, enlarge or redesign any functional element. Do not invent pockets, closures, certifications, labels, textures, seams or accessories beyond what the Product Master shows. Maintain plausible scale, gravity, tension, material behavior and contact shadows.\n\nBRAND AND LEGAL CLEANUP\nRemove all competitor logos, trademarks, distinctive competitor prints, patches, watermarks and readable brand text from the reference. Do not imitate proprietary artwork, mascots or packaging design. Apply only the approved Lacrê identity when a brand mark is genuinely visible and physically plausible. Do not place promotional copy, prices, reviews or unverified technical claims inside the image.\n\nQUALITY CONTROL\nPhotorealistic commercial photography, natural anatomy, correct fingers/hands when present, realistic material response, accurate reflections, clean color separation, high micro-detail at the focal plane, restrained sharpening, no CGI gloss, no surreal elements and no visual clutter. Deliver a single finished image at 2048 x 2048 px (or 1600 x 2000 px for on-body lifestyle scenes), sRGB, with safe crop margins for mobile and desktop."
+        },
+        {
+          "position": 4,
+          "type": "Competitor carousel image 4 of 4",
+          "description": "Competitor carousel image 4 of 4, from the Jini Cosméticos PDP.",
+          "reference_file": "Referencia de imagens - cena e prompt/ampola-centella-55ml/carrossel-concorrente/referencia-04.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/4-5c1e6590a03a242d7417725566374271-1024-1024.webp",
+          "prompt": "Create one premium e-commerce PDP image for Lacrê. This is image 4 of 4 in the SKIN1004 Ampola Madagascar Centella 55ml carousel (scene: \"Competitor carousel image 4 of 4\").\n\nREFERENCE HIERARCHY\n1. Use the attached competitor scene reference only for composition, camera position, crop, visual rhythm, lighting logic, body pose and product-to-frame ratio.\n2. Use the separately attached SKIN1004 Ampola Madagascar Centella 55ml Product Master photographs as the sole authority for the product itself.\n3. If the two references conflict, the Product Master always wins for every physical product detail.\n\nART DIRECTION\nReproduce the composition, camera framing, crop, lighting direction and mood of the attached competitor reference image (scene: \"Competitor carousel image 4 of 4\", from Jini Cosméticos). Build a premium, confident visual language for Lacrê. The image should feel refined and intentional, never juvenile, overly technical or generic-dropship. Use the Lacrê palette naturally: #2F5D50 as the primary brand color, #FBF7F3 as a clean neutral background, #4C8C6B as a controlled accent (CTAs, highlights), #E8A7A0 only as a small pop of color (never dominating the frame).\n\nPRODUCT FIDELITY\nPreserve the exact SKIN1004 Ampola Madagascar Centella 55ml silhouette, materials, hardware, seams, colors and proportions shown in the separate SKIN1004 Ampola Madagascar Centella 55ml Product Master photographs. Show O passo que mais aparece nas rotinas coreanas, chegando lacrado na sua casa.. Do not add, remove, enlarge or redesign any functional element. Do not invent pockets, closures, certifications, labels, textures, seams or accessories beyond what the Product Master shows. Maintain plausible scale, gravity, tension, material behavior and contact shadows.\n\nBRAND AND LEGAL CLEANUP\nRemove all competitor logos, trademarks, distinctive competitor prints, patches, watermarks and readable brand text from the reference. Do not imitate proprietary artwork, mascots or packaging design. Apply only the approved Lacrê identity when a brand mark is genuinely visible and physically plausible. Do not place promotional copy, prices, reviews or unverified technical claims inside the image.\n\nQUALITY CONTROL\nPhotorealistic commercial photography, natural anatomy, correct fingers/hands when present, realistic material response, accurate reflections, clean color separation, high micro-detail at the focal plane, restrained sharpening, no CGI gloss, no surreal elements and no visual clutter. Deliver a single finished image at 2048 x 2048 px (or 1600 x 2000 px for on-body lifestyle scenes), sRGB, with safe crop margins for mobile and desktop."
+        }
+      ]
+    },
+    {
+      "product_handle": "espuma-limpeza-centella-125ml",
+      "product_name": "SKIN1004 Espuma de Limpeza Centella 125ml",
+      "competitor": "Jini Cosméticos",
+      "competitor_page": "https://jinicosmeticos.com.br/produtos/skin1004-espuma-de-limpeza-facial-centella-madagascar-125ml/",
+      "real_carousel_count": 4,
+      "downloaded_carousel_count": 4,
+      "amostrado": false,
+      "references": [
+        {
+          "position": 1,
+          "type": "Competitor carousel image 1 of 4",
+          "description": "Competitor carousel image 1 of 4, from the Jini Cosméticos PDP.",
+          "reference_file": "Referencia de imagens - cena e prompt/espuma-limpeza-centella-125ml/carrossel-concorrente/referencia-01.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/34-a270788acb43fb2f7e17725640907190-1024-1024.webp",
+          "prompt": "Create one premium e-commerce PDP image for Lacrê. This is image 1 of 4 in the SKIN1004 Espuma de Limpeza Centella 125ml carousel (scene: \"Competitor carousel image 1 of 4\").\n\nREFERENCE HIERARCHY\n1. Use the attached competitor scene reference only for composition, camera position, crop, visual rhythm, lighting logic, body pose and product-to-frame ratio.\n2. Use the separately attached SKIN1004 Espuma de Limpeza Centella 125ml Product Master photographs as the sole authority for the product itself.\n3. If the two references conflict, the Product Master always wins for every physical product detail.\n\nART DIRECTION\nReproduce the composition, camera framing, crop, lighting direction and mood of the attached competitor reference image (scene: \"Competitor carousel image 1 of 4\", from Jini Cosméticos). Build a premium, confident visual language for Lacrê. The image should feel refined and intentional, never juvenile, overly technical or generic-dropship. Use the Lacrê palette naturally: #2F5D50 as the primary brand color, #FBF7F3 as a clean neutral background, #4C8C6B as a controlled accent (CTAs, highlights), #E8A7A0 only as a small pop of color (never dominating the frame).\n\nPRODUCT FIDELITY\nPreserve the exact SKIN1004 Espuma de Limpeza Centella 125ml silhouette, materials, hardware, seams, colors and proportions shown in the separate SKIN1004 Espuma de Limpeza Centella 125ml Product Master photographs. Show Toda rotina começa por uma limpeza que respeita a pele.. Do not add, remove, enlarge or redesign any functional element. Do not invent pockets, closures, certifications, labels, textures, seams or accessories beyond what the Product Master shows. Maintain plausible scale, gravity, tension, material behavior and contact shadows.\n\nBRAND AND LEGAL CLEANUP\nRemove all competitor logos, trademarks, distinctive competitor prints, patches, watermarks and readable brand text from the reference. Do not imitate proprietary artwork, mascots or packaging design. Apply only the approved Lacrê identity when a brand mark is genuinely visible and physically plausible. Do not place promotional copy, prices, reviews or unverified technical claims inside the image.\n\nQUALITY CONTROL\nPhotorealistic commercial photography, natural anatomy, correct fingers/hands when present, realistic material response, accurate reflections, clean color separation, high micro-detail at the focal plane, restrained sharpening, no CGI gloss, no surreal elements and no visual clutter. Deliver a single finished image at 2048 x 2048 px (or 1600 x 2000 px for on-body lifestyle scenes), sRGB, with safe crop margins for mobile and desktop."
+        },
+        {
+          "position": 2,
+          "type": "Competitor carousel image 2 of 4",
+          "description": "Competitor carousel image 2 of 4, from the Jini Cosméticos PDP.",
+          "reference_file": "Referencia de imagens - cena e prompt/espuma-limpeza-centella-125ml/carrossel-concorrente/referencia-02.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/32-e2f2925e01a71153d417725640906096-1024-1024.webp",
+          "prompt": "Create one premium e-commerce PDP image for Lacrê. This is image 2 of 4 in the SKIN1004 Espuma de Limpeza Centella 125ml carousel (scene: \"Competitor carousel image 2 of 4\").\n\nREFERENCE HIERARCHY\n1. Use the attached competitor scene reference only for composition, camera position, crop, visual rhythm, lighting logic, body pose and product-to-frame ratio.\n2. Use the separately attached SKIN1004 Espuma de Limpeza Centella 125ml Product Master photographs as the sole authority for the product itself.\n3. If the two references conflict, the Product Master always wins for every physical product detail.\n\nART DIRECTION\nReproduce the composition, camera framing, crop, lighting direction and mood of the attached competitor reference image (scene: \"Competitor carousel image 2 of 4\", from Jini Cosméticos). Build a premium, confident visual language for Lacrê. The image should feel refined and intentional, never juvenile, overly technical or generic-dropship. Use the Lacrê palette naturally: #2F5D50 as the primary brand color, #FBF7F3 as a clean neutral background, #4C8C6B as a controlled accent (CTAs, highlights), #E8A7A0 only as a small pop of color (never dominating the frame).\n\nPRODUCT FIDELITY\nPreserve the exact SKIN1004 Espuma de Limpeza Centella 125ml silhouette, materials, hardware, seams, colors and proportions shown in the separate SKIN1004 Espuma de Limpeza Centella 125ml Product Master photographs. Show Toda rotina começa por uma limpeza que respeita a pele.. Do not add, remove, enlarge or redesign any functional element. Do not invent pockets, closures, certifications, labels, textures, seams or accessories beyond what the Product Master shows. Maintain plausible scale, gravity, tension, material behavior and contact shadows.\n\nBRAND AND LEGAL CLEANUP\nRemove all competitor logos, trademarks, distinctive competitor prints, patches, watermarks and readable brand text from the reference. Do not imitate proprietary artwork, mascots or packaging design. Apply only the approved Lacrê identity when a brand mark is genuinely visible and physically plausible. Do not place promotional copy, prices, reviews or unverified technical claims inside the image.\n\nQUALITY CONTROL\nPhotorealistic commercial photography, natural anatomy, correct fingers/hands when present, realistic material response, accurate reflections, clean color separation, high micro-detail at the focal plane, restrained sharpening, no CGI gloss, no surreal elements and no visual clutter. Deliver a single finished image at 2048 x 2048 px (or 1600 x 2000 px for on-body lifestyle scenes), sRGB, with safe crop margins for mobile and desktop."
+        },
+        {
+          "position": 3,
+          "type": "Competitor carousel image 3 of 4",
+          "description": "Competitor carousel image 3 of 4, from the Jini Cosméticos PDP.",
+          "reference_file": "Referencia de imagens - cena e prompt/espuma-limpeza-centella-125ml/carrossel-concorrente/referencia-03.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/33-546e1a9c76c84898cb17725640910029-1024-1024.webp",
+          "prompt": "Create one premium e-commerce PDP image for Lacrê. This is image 3 of 4 in the SKIN1004 Espuma de Limpeza Centella 125ml carousel (scene: \"Competitor carousel image 3 of 4\").\n\nREFERENCE HIERARCHY\n1. Use the attached competitor scene reference only for composition, camera position, crop, visual rhythm, lighting logic, body pose and product-to-frame ratio.\n2. Use the separately attached SKIN1004 Espuma de Limpeza Centella 125ml Product Master photographs as the sole authority for the product itself.\n3. If the two references conflict, the Product Master always wins for every physical product detail.\n\nART DIRECTION\nReproduce the composition, camera framing, crop, lighting direction and mood of the attached competitor reference image (scene: \"Competitor carousel image 3 of 4\", from Jini Cosméticos). Build a premium, confident visual language for Lacrê. The image should feel refined and intentional, never juvenile, overly technical or generic-dropship. Use the Lacrê palette naturally: #2F5D50 as the primary brand color, #FBF7F3 as a clean neutral background, #4C8C6B as a controlled accent (CTAs, highlights), #E8A7A0 only as a small pop of color (never dominating the frame).\n\nPRODUCT FIDELITY\nPreserve the exact SKIN1004 Espuma de Limpeza Centella 125ml silhouette, materials, hardware, seams, colors and proportions shown in the separate SKIN1004 Espuma de Limpeza Centella 125ml Product Master photographs. Show Toda rotina começa por uma limpeza que respeita a pele.. Do not add, remove, enlarge or redesign any functional element. Do not invent pockets, closures, certifications, labels, textures, seams or accessories beyond what the Product Master shows. Maintain plausible scale, gravity, tension, material behavior and contact shadows.\n\nBRAND AND LEGAL CLEANUP\nRemove all competitor logos, trademarks, distinctive competitor prints, patches, watermarks and readable brand text from the reference. Do not imitate proprietary artwork, mascots or packaging design. Apply only the approved Lacrê identity when a brand mark is genuinely visible and physically plausible. Do not place promotional copy, prices, reviews or unverified technical claims inside the image.\n\nQUALITY CONTROL\nPhotorealistic commercial photography, natural anatomy, correct fingers/hands when present, realistic material response, accurate reflections, clean color separation, high micro-detail at the focal plane, restrained sharpening, no CGI gloss, no surreal elements and no visual clutter. Deliver a single finished image at 2048 x 2048 px (or 1600 x 2000 px for on-body lifestyle scenes), sRGB, with safe crop margins for mobile and desktop."
+        },
+        {
+          "position": 4,
+          "type": "Competitor carousel image 4 of 4",
+          "description": "Competitor carousel image 4 of 4, from the Jini Cosméticos PDP.",
+          "reference_file": "Referencia de imagens - cena e prompt/espuma-limpeza-centella-125ml/carrossel-concorrente/referencia-04.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/31-3b7ef289502a69380117725640908094-1024-1024.webp",
+          "prompt": "Create one premium e-commerce PDP image for Lacrê. This is image 4 of 4 in the SKIN1004 Espuma de Limpeza Centella 125ml carousel (scene: \"Competitor carousel image 4 of 4\").\n\nREFERENCE HIERARCHY\n1. Use the attached competitor scene reference only for composition, camera position, crop, visual rhythm, lighting logic, body pose and product-to-frame ratio.\n2. Use the separately attached SKIN1004 Espuma de Limpeza Centella 125ml Product Master photographs as the sole authority for the product itself.\n3. If the two references conflict, the Product Master always wins for every physical product detail.\n\nART DIRECTION\nReproduce the composition, camera framing, crop, lighting direction and mood of the attached competitor reference image (scene: \"Competitor carousel image 4 of 4\", from Jini Cosméticos). Build a premium, confident visual language for Lacrê. The image should feel refined and intentional, never juvenile, overly technical or generic-dropship. Use the Lacrê palette naturally: #2F5D50 as the primary brand color, #FBF7F3 as a clean neutral background, #4C8C6B as a controlled accent (CTAs, highlights), #E8A7A0 only as a small pop of color (never dominating the frame).\n\nPRODUCT FIDELITY\nPreserve the exact SKIN1004 Espuma de Limpeza Centella 125ml silhouette, materials, hardware, seams, colors and proportions shown in the separate SKIN1004 Espuma de Limpeza Centella 125ml Product Master photographs. Show Toda rotina começa por uma limpeza que respeita a pele.. Do not add, remove, enlarge or redesign any functional element. Do not invent pockets, closures, certifications, labels, textures, seams or accessories beyond what the Product Master shows. Maintain plausible scale, gravity, tension, material behavior and contact shadows.\n\nBRAND AND LEGAL CLEANUP\nRemove all competitor logos, trademarks, distinctive competitor prints, patches, watermarks and readable brand text from the reference. Do not imitate proprietary artwork, mascots or packaging design. Apply only the approved Lacrê identity when a brand mark is genuinely visible and physically plausible. Do not place promotional copy, prices, reviews or unverified technical claims inside the image.\n\nQUALITY CONTROL\nPhotorealistic commercial photography, natural anatomy, correct fingers/hands when present, realistic material response, accurate reflections, clean color separation, high micro-detail at the focal plane, restrained sharpening, no CGI gloss, no surreal elements and no visual clutter. Deliver a single finished image at 2048 x 2048 px (or 1600 x 2000 px for on-body lifestyle scenes), sRGB, with safe crop margins for mobile and desktop."
+        }
+      ]
+    },
+    {
+      "product_handle": "creme-calmante-centella-75ml",
+      "product_name": "SKIN1004 Creme Calmante Centella 75ml",
+      "competitor": "Jini Cosméticos",
+      "competitor_page": "https://jinicosmeticos.com.br/produtos/skin1004-creme-calmante-centella-madagascar-75ml/",
+      "real_carousel_count": 3,
+      "downloaded_carousel_count": 3,
+      "amostrado": false,
+      "references": [
+        {
+          "position": 1,
+          "type": "Competitor carousel image 1 of 3",
+          "description": "Competitor carousel image 1 of 3, from the Jini Cosméticos PDP.",
+          "reference_file": "Referencia de imagens - cena e prompt/creme-calmante-centella-75ml/carrossel-concorrente/referencia-01.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/41-78de4d5665f3bb01d717725664820171-1024-1024.webp",
+          "prompt": "Create one premium e-commerce PDP image for Lacrê. This is image 1 of 3 in the SKIN1004 Creme Calmante Centella 75ml carousel (scene: \"Competitor carousel image 1 of 3\").\n\nREFERENCE HIERARCHY\n1. Use the attached competitor scene reference only for composition, camera position, crop, visual rhythm, lighting logic, body pose and product-to-frame ratio.\n2. Use the separately attached SKIN1004 Creme Calmante Centella 75ml Product Master photographs as the sole authority for the product itself.\n3. If the two references conflict, the Product Master always wins for every physical product detail.\n\nART DIRECTION\nReproduce the composition, camera framing, crop, lighting direction and mood of the attached competitor reference image (scene: \"Competitor carousel image 1 of 3\", from Jini Cosméticos). Build a premium, confident visual language for Lacrê. The image should feel refined and intentional, never juvenile, overly technical or generic-dropship. Use the Lacrê palette naturally: #2F5D50 as the primary brand color, #FBF7F3 as a clean neutral background, #4C8C6B as a controlled accent (CTAs, highlights), #E8A7A0 only as a small pop of color (never dominating the frame).\n\nPRODUCT FIDELITY\nPreserve the exact SKIN1004 Creme Calmante Centella 75ml silhouette, materials, hardware, seams, colors and proportions shown in the separate SKIN1004 Creme Calmante Centella 75ml Product Master photographs. Show Fecha a rotina e deixa a pele confortável o dia todo.. Do not add, remove, enlarge or redesign any functional element. Do not invent pockets, closures, certifications, labels, textures, seams or accessories beyond what the Product Master shows. Maintain plausible scale, gravity, tension, material behavior and contact shadows.\n\nBRAND AND LEGAL CLEANUP\nRemove all competitor logos, trademarks, distinctive competitor prints, patches, watermarks and readable brand text from the reference. Do not imitate proprietary artwork, mascots or packaging design. Apply only the approved Lacrê identity when a brand mark is genuinely visible and physically plausible. Do not place promotional copy, prices, reviews or unverified technical claims inside the image.\n\nQUALITY CONTROL\nPhotorealistic commercial photography, natural anatomy, correct fingers/hands when present, realistic material response, accurate reflections, clean color separation, high micro-detail at the focal plane, restrained sharpening, no CGI gloss, no surreal elements and no visual clutter. Deliver a single finished image at 2048 x 2048 px (or 1600 x 2000 px for on-body lifestyle scenes), sRGB, with safe crop margins for mobile and desktop."
+        },
+        {
+          "position": 2,
+          "type": "Competitor carousel image 2 of 3",
+          "description": "Competitor carousel image 2 of 3, from the Jini Cosméticos PDP.",
+          "reference_file": "Referencia de imagens - cena e prompt/creme-calmante-centella-75ml/carrossel-concorrente/referencia-02.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/40-09e229916b09516a5e17725664823972-1024-1024.webp",
+          "prompt": "Create one premium e-commerce PDP image for Lacrê. This is image 2 of 3 in the SKIN1004 Creme Calmante Centella 75ml carousel (scene: \"Competitor carousel image 2 of 3\").\n\nREFERENCE HIERARCHY\n1. Use the attached competitor scene reference only for composition, camera position, crop, visual rhythm, lighting logic, body pose and product-to-frame ratio.\n2. Use the separately attached SKIN1004 Creme Calmante Centella 75ml Product Master photographs as the sole authority for the product itself.\n3. If the two references conflict, the Product Master always wins for every physical product detail.\n\nART DIRECTION\nReproduce the composition, camera framing, crop, lighting direction and mood of the attached competitor reference image (scene: \"Competitor carousel image 2 of 3\", from Jini Cosméticos). Build a premium, confident visual language for Lacrê. The image should feel refined and intentional, never juvenile, overly technical or generic-dropship. Use the Lacrê palette naturally: #2F5D50 as the primary brand color, #FBF7F3 as a clean neutral background, #4C8C6B as a controlled accent (CTAs, highlights), #E8A7A0 only as a small pop of color (never dominating the frame).\n\nPRODUCT FIDELITY\nPreserve the exact SKIN1004 Creme Calmante Centella 75ml silhouette, materials, hardware, seams, colors and proportions shown in the separate SKIN1004 Creme Calmante Centella 75ml Product Master photographs. Show Fecha a rotina e deixa a pele confortável o dia todo.. Do not add, remove, enlarge or redesign any functional element. Do not invent pockets, closures, certifications, labels, textures, seams or accessories beyond what the Product Master shows. Maintain plausible scale, gravity, tension, material behavior and contact shadows.\n\nBRAND AND LEGAL CLEANUP\nRemove all competitor logos, trademarks, distinctive competitor prints, patches, watermarks and readable brand text from the reference. Do not imitate proprietary artwork, mascots or packaging design. Apply only the approved Lacrê identity when a brand mark is genuinely visible and physically plausible. Do not place promotional copy, prices, reviews or unverified technical claims inside the image.\n\nQUALITY CONTROL\nPhotorealistic commercial photography, natural anatomy, correct fingers/hands when present, realistic material response, accurate reflections, clean color separation, high micro-detail at the focal plane, restrained sharpening, no CGI gloss, no surreal elements and no visual clutter. Deliver a single finished image at 2048 x 2048 px (or 1600 x 2000 px for on-body lifestyle scenes), sRGB, with safe crop margins for mobile and desktop."
+        },
+        {
+          "position": 3,
+          "type": "Competitor carousel image 3 of 3",
+          "description": "Competitor carousel image 3 of 3, from the Jini Cosméticos PDP.",
+          "reference_file": "Referencia de imagens - cena e prompt/creme-calmante-centella-75ml/carrossel-concorrente/referencia-03.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/42-81a5e2becb743dfd1c17725664823746-1024-1024.webp",
+          "prompt": "Create one premium e-commerce PDP image for Lacrê. This is image 3 of 3 in the SKIN1004 Creme Calmante Centella 75ml carousel (scene: \"Competitor carousel image 3 of 3\").\n\nREFERENCE HIERARCHY\n1. Use the attached competitor scene reference only for composition, camera position, crop, visual rhythm, lighting logic, body pose and product-to-frame ratio.\n2. Use the separately attached SKIN1004 Creme Calmante Centella 75ml Product Master photographs as the sole authority for the product itself.\n3. If the two references conflict, the Product Master always wins for every physical product detail.\n\nART DIRECTION\nReproduce the composition, camera framing, crop, lighting direction and mood of the attached competitor reference image (scene: \"Competitor carousel image 3 of 3\", from Jini Cosméticos). Build a premium, confident visual language for Lacrê. The image should feel refined and intentional, never juvenile, overly technical or generic-dropship. Use the Lacrê palette naturally: #2F5D50 as the primary brand color, #FBF7F3 as a clean neutral background, #4C8C6B as a controlled accent (CTAs, highlights), #E8A7A0 only as a small pop of color (never dominating the frame).\n\nPRODUCT FIDELITY\nPreserve the exact SKIN1004 Creme Calmante Centella 75ml silhouette, materials, hardware, seams, colors and proportions shown in the separate SKIN1004 Creme Calmante Centella 75ml Product Master photographs. Show Fecha a rotina e deixa a pele confortável o dia todo.. Do not add, remove, enlarge or redesign any functional element. Do not invent pockets, closures, certifications, labels, textures, seams or accessories beyond what the Product Master shows. Maintain plausible scale, gravity, tension, material behavior and contact shadows.\n\nBRAND AND LEGAL CLEANUP\nRemove all competitor logos, trademarks, distinctive competitor prints, patches, watermarks and readable brand text from the reference. Do not imitate proprietary artwork, mascots or packaging design. Apply only the approved Lacrê identity when a brand mark is genuinely visible and physically plausible. Do not place promotional copy, prices, reviews or unverified technical claims inside the image.\n\nQUALITY CONTROL\nPhotorealistic commercial photography, natural anatomy, correct fingers/hands when present, realistic material response, accurate reflections, clean color separation, high micro-detail at the focal plane, restrained sharpening, no CGI gloss, no surreal elements and no visual clutter. Deliver a single finished image at 2048 x 2048 px (or 1600 x 2000 px for on-body lifestyle scenes), sRGB, with safe crop margins for mobile and desktop."
+        }
+      ]
+    },
+    {
+      "product_handle": "kit-rotina-centella-3-passos",
+      "product_name": "Kit Rotina Centella 3 Passos (espuma + ampola + creme)",
+      "competitor": "Jini Cosméticos",
+      "competitor_page": "https://jinicosmeticos.com.br/produtos/skin1004-kit-de-viagem-centella-com-5-miniaturas-l7kbd/",
+      "real_carousel_count": 4,
+      "downloaded_carousel_count": 4,
+      "amostrado": false,
+      "references": [
+        {
+          "position": 1,
+          "type": "Competitor carousel image 1 of 4",
+          "description": "Competitor carousel image 1 of 4, from the Jini Cosméticos PDP.",
+          "reference_file": "Referencia de imagens - cena e prompt/kit-rotina-centella-3-passos/carrossel-concorrente/referencia-01.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/6-58d5548bcfea12b22217671291886925-1024-1024.webp",
+          "prompt": "Create one premium e-commerce PDP image for Lacrê. This is image 1 of 4 in the Kit Rotina Centella 3 Passos (espuma + ampola + creme) carousel (scene: \"Competitor carousel image 1 of 4\").\n\nREFERENCE HIERARCHY\n1. Use the attached competitor scene reference only for composition, camera position, crop, visual rhythm, lighting logic, body pose and product-to-frame ratio.\n2. Use the separately attached Kit Rotina Centella 3 Passos (espuma + ampola + creme) Product Master photographs as the sole authority for the product itself.\n3. If the two references conflict, the Product Master always wins for every physical product detail.\n\nART DIRECTION\nReproduce the composition, camera framing, crop, lighting direction and mood of the attached competitor reference image (scene: \"Competitor carousel image 1 of 4\", from Jini Cosméticos). Build a premium, confident visual language for Lacrê. The image should feel refined and intentional, never juvenile, overly technical or generic-dropship. Use the Lacrê palette naturally: #2F5D50 as the primary brand color, #FBF7F3 as a clean neutral background, #4C8C6B as a controlled accent (CTAs, highlights), #E8A7A0 only as a small pop of color (never dominating the frame).\n\nPRODUCT FIDELITY\nPreserve the exact Kit Rotina Centella 3 Passos (espuma + ampola + creme) silhouette, materials, hardware, seams, colors and proportions shown in the separate Kit Rotina Centella 3 Passos (espuma + ampola + creme) Product Master photographs. Show Para quem quer começar a rotina coreana do jeito certo, ou presentear quem quer.. Do not add, remove, enlarge or redesign any functional element. Do not invent pockets, closures, certifications, labels, textures, seams or accessories beyond what the Product Master shows. Maintain plausible scale, gravity, tension, material behavior and contact shadows.\n\nBRAND AND LEGAL CLEANUP\nRemove all competitor logos, trademarks, distinctive competitor prints, patches, watermarks and readable brand text from the reference. Do not imitate proprietary artwork, mascots or packaging design. Apply only the approved Lacrê identity when a brand mark is genuinely visible and physically plausible. Do not place promotional copy, prices, reviews or unverified technical claims inside the image.\n\nQUALITY CONTROL\nPhotorealistic commercial photography, natural anatomy, correct fingers/hands when present, realistic material response, accurate reflections, clean color separation, high micro-detail at the focal plane, restrained sharpening, no CGI gloss, no surreal elements and no visual clutter. Deliver a single finished image at 2048 x 2048 px (or 1600 x 2000 px for on-body lifestyle scenes), sRGB, with safe crop margins for mobile and desktop."
+        },
+        {
+          "position": 2,
+          "type": "Competitor carousel image 2 of 4",
+          "description": "Competitor carousel image 2 of 4, from the Jini Cosméticos PDP.",
+          "reference_file": "Referencia de imagens - cena e prompt/kit-rotina-centella-3-passos/carrossel-concorrente/referencia-02.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/3-2481d68e1920cf070617671291890859-1024-1024.webp",
+          "prompt": "Create one premium e-commerce PDP image for Lacrê. This is image 2 of 4 in the Kit Rotina Centella 3 Passos (espuma + ampola + creme) carousel (scene: \"Competitor carousel image 2 of 4\").\n\nREFERENCE HIERARCHY\n1. Use the attached competitor scene reference only for composition, camera position, crop, visual rhythm, lighting logic, body pose and product-to-frame ratio.\n2. Use the separately attached Kit Rotina Centella 3 Passos (espuma + ampola + creme) Product Master photographs as the sole authority for the product itself.\n3. If the two references conflict, the Product Master always wins for every physical product detail.\n\nART DIRECTION\nReproduce the composition, camera framing, crop, lighting direction and mood of the attached competitor reference image (scene: \"Competitor carousel image 2 of 4\", from Jini Cosméticos). Build a premium, confident visual language for Lacrê. The image should feel refined and intentional, never juvenile, overly technical or generic-dropship. Use the Lacrê palette naturally: #2F5D50 as the primary brand color, #FBF7F3 as a clean neutral background, #4C8C6B as a controlled accent (CTAs, highlights), #E8A7A0 only as a small pop of color (never dominating the frame).\n\nPRODUCT FIDELITY\nPreserve the exact Kit Rotina Centella 3 Passos (espuma + ampola + creme) silhouette, materials, hardware, seams, colors and proportions shown in the separate Kit Rotina Centella 3 Passos (espuma + ampola + creme) Product Master photographs. Show Para quem quer começar a rotina coreana do jeito certo, ou presentear quem quer.. Do not add, remove, enlarge or redesign any functional element. Do not invent pockets, closures, certifications, labels, textures, seams or accessories beyond what the Product Master shows. Maintain plausible scale, gravity, tension, material behavior and contact shadows.\n\nBRAND AND LEGAL CLEANUP\nRemove all competitor logos, trademarks, distinctive competitor prints, patches, watermarks and readable brand text from the reference. Do not imitate proprietary artwork, mascots or packaging design. Apply only the approved Lacrê identity when a brand mark is genuinely visible and physically plausible. Do not place promotional copy, prices, reviews or unverified technical claims inside the image.\n\nQUALITY CONTROL\nPhotorealistic commercial photography, natural anatomy, correct fingers/hands when present, realistic material response, accurate reflections, clean color separation, high micro-detail at the focal plane, restrained sharpening, no CGI gloss, no surreal elements and no visual clutter. Deliver a single finished image at 2048 x 2048 px (or 1600 x 2000 px for on-body lifestyle scenes), sRGB, with safe crop margins for mobile and desktop."
+        },
+        {
+          "position": 3,
+          "type": "Competitor carousel image 3 of 4",
+          "description": "Competitor carousel image 3 of 4, from the Jini Cosméticos PDP.",
+          "reference_file": "Referencia de imagens - cena e prompt/kit-rotina-centella-3-passos/carrossel-concorrente/referencia-03.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/5-42e8b5278a495d3c5b17671291890221-1024-1024.webp",
+          "prompt": "Create one premium e-commerce PDP image for Lacrê. This is image 3 of 4 in the Kit Rotina Centella 3 Passos (espuma + ampola + creme) carousel (scene: \"Competitor carousel image 3 of 4\").\n\nREFERENCE HIERARCHY\n1. Use the attached competitor scene reference only for composition, camera position, crop, visual rhythm, lighting logic, body pose and product-to-frame ratio.\n2. Use the separately attached Kit Rotina Centella 3 Passos (espuma + ampola + creme) Product Master photographs as the sole authority for the product itself.\n3. If the two references conflict, the Product Master always wins for every physical product detail.\n\nART DIRECTION\nReproduce the composition, camera framing, crop, lighting direction and mood of the attached competitor reference image (scene: \"Competitor carousel image 3 of 4\", from Jini Cosméticos). Build a premium, confident visual language for Lacrê. The image should feel refined and intentional, never juvenile, overly technical or generic-dropship. Use the Lacrê palette naturally: #2F5D50 as the primary brand color, #FBF7F3 as a clean neutral background, #4C8C6B as a controlled accent (CTAs, highlights), #E8A7A0 only as a small pop of color (never dominating the frame).\n\nPRODUCT FIDELITY\nPreserve the exact Kit Rotina Centella 3 Passos (espuma + ampola + creme) silhouette, materials, hardware, seams, colors and proportions shown in the separate Kit Rotina Centella 3 Passos (espuma + ampola + creme) Product Master photographs. Show Para quem quer começar a rotina coreana do jeito certo, ou presentear quem quer.. Do not add, remove, enlarge or redesign any functional element. Do not invent pockets, closures, certifications, labels, textures, seams or accessories beyond what the Product Master shows. Maintain plausible scale, gravity, tension, material behavior and contact shadows.\n\nBRAND AND LEGAL CLEANUP\nRemove all competitor logos, trademarks, distinctive competitor prints, patches, watermarks and readable brand text from the reference. Do not imitate proprietary artwork, mascots or packaging design. Apply only the approved Lacrê identity when a brand mark is genuinely visible and physically plausible. Do not place promotional copy, prices, reviews or unverified technical claims inside the image.\n\nQUALITY CONTROL\nPhotorealistic commercial photography, natural anatomy, correct fingers/hands when present, realistic material response, accurate reflections, clean color separation, high micro-detail at the focal plane, restrained sharpening, no CGI gloss, no surreal elements and no visual clutter. Deliver a single finished image at 2048 x 2048 px (or 1600 x 2000 px for on-body lifestyle scenes), sRGB, with safe crop margins for mobile and desktop."
+        },
+        {
+          "position": 4,
+          "type": "Competitor carousel image 4 of 4",
+          "description": "Competitor carousel image 4 of 4, from the Jini Cosméticos PDP.",
+          "reference_file": "Referencia de imagens - cena e prompt/kit-rotina-centella-3-passos/carrossel-concorrente/referencia-04.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/2-60d3bc7f34927149ec17671291883102-1024-1024.webp",
+          "prompt": "Create one premium e-commerce PDP image for Lacrê. This is image 4 of 4 in the Kit Rotina Centella 3 Passos (espuma + ampola + creme) carousel (scene: \"Competitor carousel image 4 of 4\").\n\nREFERENCE HIERARCHY\n1. Use the attached competitor scene reference only for composition, camera position, crop, visual rhythm, lighting logic, body pose and product-to-frame ratio.\n2. Use the separately attached Kit Rotina Centella 3 Passos (espuma + ampola + creme) Product Master photographs as the sole authority for the product itself.\n3. If the two references conflict, the Product Master always wins for every physical product detail.\n\nART DIRECTION\nReproduce the composition, camera framing, crop, lighting direction and mood of the attached competitor reference image (scene: \"Competitor carousel image 4 of 4\", from Jini Cosméticos). Build a premium, confident visual language for Lacrê. The image should feel refined and intentional, never juvenile, overly technical or generic-dropship. Use the Lacrê palette naturally: #2F5D50 as the primary brand color, #FBF7F3 as a clean neutral background, #4C8C6B as a controlled accent (CTAs, highlights), #E8A7A0 only as a small pop of color (never dominating the frame).\n\nPRODUCT FIDELITY\nPreserve the exact Kit Rotina Centella 3 Passos (espuma + ampola + creme) silhouette, materials, hardware, seams, colors and proportions shown in the separate Kit Rotina Centella 3 Passos (espuma + ampola + creme) Product Master photographs. Show Para quem quer começar a rotina coreana do jeito certo, ou presentear quem quer.. Do not add, remove, enlarge or redesign any functional element. Do not invent pockets, closures, certifications, labels, textures, seams or accessories beyond what the Product Master shows. Maintain plausible scale, gravity, tension, material behavior and contact shadows.\n\nBRAND AND LEGAL CLEANUP\nRemove all competitor logos, trademarks, distinctive competitor prints, patches, watermarks and readable brand text from the reference. Do not imitate proprietary artwork, mascots or packaging design. Apply only the approved Lacrê identity when a brand mark is genuinely visible and physically plausible. Do not place promotional copy, prices, reviews or unverified technical claims inside the image.\n\nQUALITY CONTROL\nPhotorealistic commercial photography, natural anatomy, correct fingers/hands when present, realistic material response, accurate reflections, clean color separation, high micro-detail at the focal plane, restrained sharpening, no CGI gloss, no surreal elements and no visual clutter. Deliver a single finished image at 2048 x 2048 px (or 1600 x 2000 px for on-body lifestyle scenes), sRGB, with safe crop margins for mobile and desktop."
+        }
+      ]
+    },
+    {
+      "product_handle": "mascara-facial-centella-1un",
+      "product_name": "SKIN1004 Máscara Facial de Ampola Centella 25ml (1 unidade)",
+      "competitor": "Jini Cosméticos",
+      "competitor_page": "https://jinicosmeticos.com.br/produtos/skin1004-mascara-de-ampola-de-gel-aquoso-centella-25ml-x5/",
+      "real_carousel_count": 3,
+      "downloaded_carousel_count": 3,
+      "amostrado": false,
+      "references": [
+        {
+          "position": 1,
+          "type": "Competitor carousel image 1 of 3",
+          "description": "Competitor carousel image 1 of 3, from the Jini Cosméticos PDP.",
+          "reference_file": "Referencia de imagens - cena e prompt/mascara-facial-centella-1un/carrossel-concorrente/referencia-01.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/13-699e32563ceaa895ba17725590731277-1024-1024.webp",
+          "prompt": "Create one premium e-commerce PDP image for Lacrê. This is image 1 of 3 in the SKIN1004 Máscara Facial de Ampola Centella 25ml (1 unidade) carousel (scene: \"Competitor carousel image 1 of 3\").\n\nREFERENCE HIERARCHY\n1. Use the attached competitor scene reference only for composition, camera position, crop, visual rhythm, lighting logic, body pose and product-to-frame ratio.\n2. Use the separately attached SKIN1004 Máscara Facial de Ampola Centella 25ml (1 unidade) Product Master photographs as the sole authority for the product itself.\n3. If the two references conflict, the Product Master always wins for every physical product detail.\n\nART DIRECTION\nReproduce the composition, camera framing, crop, lighting direction and mood of the attached competitor reference image (scene: \"Competitor carousel image 1 of 3\", from Jini Cosméticos). Build a premium, confident visual language for Lacrê. The image should feel refined and intentional, never juvenile, overly technical or generic-dropship. Use the Lacrê palette naturally: #2F5D50 as the primary brand color, #FBF7F3 as a clean neutral background, #4C8C6B as a controlled accent (CTAs, highlights), #E8A7A0 only as a small pop of color (never dominating the frame).\n\nPRODUCT FIDELITY\nPreserve the exact SKIN1004 Máscara Facial de Ampola Centella 25ml (1 unidade) silhouette, materials, hardware, seams, colors and proportions shown in the separate SKIN1004 Máscara Facial de Ampola Centella 25ml (1 unidade) Product Master photographs. Show Um ritual de 15 minutos para fechar o dia.. Do not add, remove, enlarge or redesign any functional element. Do not invent pockets, closures, certifications, labels, textures, seams or accessories beyond what the Product Master shows. Maintain plausible scale, gravity, tension, material behavior and contact shadows.\n\nBRAND AND LEGAL CLEANUP\nRemove all competitor logos, trademarks, distinctive competitor prints, patches, watermarks and readable brand text from the reference. Do not imitate proprietary artwork, mascots or packaging design. Apply only the approved Lacrê identity when a brand mark is genuinely visible and physically plausible. Do not place promotional copy, prices, reviews or unverified technical claims inside the image.\n\nQUALITY CONTROL\nPhotorealistic commercial photography, natural anatomy, correct fingers/hands when present, realistic material response, accurate reflections, clean color separation, high micro-detail at the focal plane, restrained sharpening, no CGI gloss, no surreal elements and no visual clutter. Deliver a single finished image at 2048 x 2048 px (or 1600 x 2000 px for on-body lifestyle scenes), sRGB, with safe crop margins for mobile and desktop."
+        },
+        {
+          "position": 2,
+          "type": "Competitor carousel image 2 of 3",
+          "description": "Competitor carousel image 2 of 3, from the Jini Cosméticos PDP.",
+          "reference_file": "Referencia de imagens - cena e prompt/mascara-facial-centella-1un/carrossel-concorrente/referencia-02.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/15-3b03040811a1d094aa17725590851465-1024-1024.webp",
+          "prompt": "Create one premium e-commerce PDP image for Lacrê. This is image 2 of 3 in the SKIN1004 Máscara Facial de Ampola Centella 25ml (1 unidade) carousel (scene: \"Competitor carousel image 2 of 3\").\n\nREFERENCE HIERARCHY\n1. Use the attached competitor scene reference only for composition, camera position, crop, visual rhythm, lighting logic, body pose and product-to-frame ratio.\n2. Use the separately attached SKIN1004 Máscara Facial de Ampola Centella 25ml (1 unidade) Product Master photographs as the sole authority for the product itself.\n3. If the two references conflict, the Product Master always wins for every physical product detail.\n\nART DIRECTION\nReproduce the composition, camera framing, crop, lighting direction and mood of the attached competitor reference image (scene: \"Competitor carousel image 2 of 3\", from Jini Cosméticos). Build a premium, confident visual language for Lacrê. The image should feel refined and intentional, never juvenile, overly technical or generic-dropship. Use the Lacrê palette naturally: #2F5D50 as the primary brand color, #FBF7F3 as a clean neutral background, #4C8C6B as a controlled accent (CTAs, highlights), #E8A7A0 only as a small pop of color (never dominating the frame).\n\nPRODUCT FIDELITY\nPreserve the exact SKIN1004 Máscara Facial de Ampola Centella 25ml (1 unidade) silhouette, materials, hardware, seams, colors and proportions shown in the separate SKIN1004 Máscara Facial de Ampola Centella 25ml (1 unidade) Product Master photographs. Show Um ritual de 15 minutos para fechar o dia.. Do not add, remove, enlarge or redesign any functional element. Do not invent pockets, closures, certifications, labels, textures, seams or accessories beyond what the Product Master shows. Maintain plausible scale, gravity, tension, material behavior and contact shadows.\n\nBRAND AND LEGAL CLEANUP\nRemove all competitor logos, trademarks, distinctive competitor prints, patches, watermarks and readable brand text from the reference. Do not imitate proprietary artwork, mascots or packaging design. Apply only the approved Lacrê identity when a brand mark is genuinely visible and physically plausible. Do not place promotional copy, prices, reviews or unverified technical claims inside the image.\n\nQUALITY CONTROL\nPhotorealistic commercial photography, natural anatomy, correct fingers/hands when present, realistic material response, accurate reflections, clean color separation, high micro-detail at the focal plane, restrained sharpening, no CGI gloss, no surreal elements and no visual clutter. Deliver a single finished image at 2048 x 2048 px (or 1600 x 2000 px for on-body lifestyle scenes), sRGB, with safe crop margins for mobile and desktop."
+        },
+        {
+          "position": 3,
+          "type": "Competitor carousel image 3 of 3",
+          "description": "Competitor carousel image 3 of 3, from the Jini Cosméticos PDP.",
+          "reference_file": "Referencia de imagens - cena e prompt/mascara-facial-centella-1un/carrossel-concorrente/referencia-03.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/16-4ff8053b2904e43cb917725590955668-1024-1024.webp",
+          "prompt": "Create one premium e-commerce PDP image for Lacrê. This is image 3 of 3 in the SKIN1004 Máscara Facial de Ampola Centella 25ml (1 unidade) carousel (scene: \"Competitor carousel image 3 of 3\").\n\nREFERENCE HIERARCHY\n1. Use the attached competitor scene reference only for composition, camera position, crop, visual rhythm, lighting logic, body pose and product-to-frame ratio.\n2. Use the separately attached SKIN1004 Máscara Facial de Ampola Centella 25ml (1 unidade) Product Master photographs as the sole authority for the product itself.\n3. If the two references conflict, the Product Master always wins for every physical product detail.\n\nART DIRECTION\nReproduce the composition, camera framing, crop, lighting direction and mood of the attached competitor reference image (scene: \"Competitor carousel image 3 of 3\", from Jini Cosméticos). Build a premium, confident visual language for Lacrê. The image should feel refined and intentional, never juvenile, overly technical or generic-dropship. Use the Lacrê palette naturally: #2F5D50 as the primary brand color, #FBF7F3 as a clean neutral background, #4C8C6B as a controlled accent (CTAs, highlights), #E8A7A0 only as a small pop of color (never dominating the frame).\n\nPRODUCT FIDELITY\nPreserve the exact SKIN1004 Máscara Facial de Ampola Centella 25ml (1 unidade) silhouette, materials, hardware, seams, colors and proportions shown in the separate SKIN1004 Máscara Facial de Ampola Centella 25ml (1 unidade) Product Master photographs. Show Um ritual de 15 minutos para fechar o dia.. Do not add, remove, enlarge or redesign any functional element. Do not invent pockets, closures, certifications, labels, textures, seams or accessories beyond what the Product Master shows. Maintain plausible scale, gravity, tension, material behavior and contact shadows.\n\nBRAND AND LEGAL CLEANUP\nRemove all competitor logos, trademarks, distinctive competitor prints, patches, watermarks and readable brand text from the reference. Do not imitate proprietary artwork, mascots or packaging design. Apply only the approved Lacrê identity when a brand mark is genuinely visible and physically plausible. Do not place promotional copy, prices, reviews or unverified technical claims inside the image.\n\nQUALITY CONTROL\nPhotorealistic commercial photography, natural anatomy, correct fingers/hands when present, realistic material response, accurate reflections, clean color separation, high micro-detail at the focal plane, restrained sharpening, no CGI gloss, no surreal elements and no visual clutter. Deliver a single finished image at 2048 x 2048 px (or 1600 x 2000 px for on-body lifestyle scenes), sRGB, with safe crop margins for mobile and desktop."
+        }
+      ]
+    },
+    {
+      "product_handle": "caixinha-presente-glow",
+      "product_name": "Caixinha Presente Glow (3 itens originais selecionados)",
+      "competitor": "Jini Cosméticos",
+      "competitor_page": "https://jinicosmeticos.com.br/produtos/medicube-toner-pads-zero-poros-2-0-70pad-lke4r/",
+      "real_carousel_count": 3,
+      "downloaded_carousel_count": 3,
+      "amostrado": false,
+      "references": [
+        {
+          "position": 1,
+          "type": "Competitor carousel image 1 of 3",
+          "description": "Competitor carousel image 1 of 3, from the Jini Cosméticos PDP.",
+          "reference_file": "Referencia de imagens - cena e prompt/caixinha-presente-glow/carrossel-concorrente/referencia-01.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/12-3c8d0bf09d651bca9817726287183651-1024-1024.webp",
+          "prompt": "Create one premium e-commerce PDP image for Lacrê. This is image 1 of 3 in the Caixinha Presente Glow (3 itens originais selecionados) carousel (scene: \"Competitor carousel image 1 of 3\").\n\nREFERENCE HIERARCHY\n1. Use the attached competitor scene reference only for composition, camera position, crop, visual rhythm, lighting logic, body pose and product-to-frame ratio.\n2. Use the separately attached Caixinha Presente Glow (3 itens originais selecionados) Product Master photographs as the sole authority for the product itself.\n3. If the two references conflict, the Product Master always wins for every physical product detail.\n\nART DIRECTION\nReproduce the composition, camera framing, crop, lighting direction and mood of the attached competitor reference image (scene: \"Competitor carousel image 1 of 3\", from Jini Cosméticos). Build a premium, confident visual language for Lacrê. The image should feel refined and intentional, never juvenile, overly technical or generic-dropship. Use the Lacrê palette naturally: #2F5D50 as the primary brand color, #FBF7F3 as a clean neutral background, #4C8C6B as a controlled accent (CTAs, highlights), #E8A7A0 only as a small pop of color (never dominating the frame).\n\nPRODUCT FIDELITY\nPreserve the exact Caixinha Presente Glow (3 itens originais selecionados) silhouette, materials, hardware, seams, colors and proportions shown in the separate Caixinha Presente Glow (3 itens originais selecionados) Product Master photographs. Show Para quando você quer acertar no presente sem saber a rotina dela.. Do not add, remove, enlarge or redesign any functional element. Do not invent pockets, closures, certifications, labels, textures, seams or accessories beyond what the Product Master shows. Maintain plausible scale, gravity, tension, material behavior and contact shadows.\n\nBRAND AND LEGAL CLEANUP\nRemove all competitor logos, trademarks, distinctive competitor prints, patches, watermarks and readable brand text from the reference. Do not imitate proprietary artwork, mascots or packaging design. Apply only the approved Lacrê identity when a brand mark is genuinely visible and physically plausible. Do not place promotional copy, prices, reviews or unverified technical claims inside the image.\n\nQUALITY CONTROL\nPhotorealistic commercial photography, natural anatomy, correct fingers/hands when present, realistic material response, accurate reflections, clean color separation, high micro-detail at the focal plane, restrained sharpening, no CGI gloss, no surreal elements and no visual clutter. Deliver a single finished image at 2048 x 2048 px (or 1600 x 2000 px for on-body lifestyle scenes), sRGB, with safe crop margins for mobile and desktop."
+        },
+        {
+          "position": 2,
+          "type": "Competitor carousel image 2 of 3",
+          "description": "Competitor carousel image 2 of 3, from the Jini Cosméticos PDP.",
+          "reference_file": "Referencia de imagens - cena e prompt/caixinha-presente-glow/carrossel-concorrente/referencia-02.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/13-66544a3908d3a54ef317726287185900-1024-1024.webp",
+          "prompt": "Create one premium e-commerce PDP image for Lacrê. This is image 2 of 3 in the Caixinha Presente Glow (3 itens originais selecionados) carousel (scene: \"Competitor carousel image 2 of 3\").\n\nREFERENCE HIERARCHY\n1. Use the attached competitor scene reference only for composition, camera position, crop, visual rhythm, lighting logic, body pose and product-to-frame ratio.\n2. Use the separately attached Caixinha Presente Glow (3 itens originais selecionados) Product Master photographs as the sole authority for the product itself.\n3. If the two references conflict, the Product Master always wins for every physical product detail.\n\nART DIRECTION\nReproduce the composition, camera framing, crop, lighting direction and mood of the attached competitor reference image (scene: \"Competitor carousel image 2 of 3\", from Jini Cosméticos). Build a premium, confident visual language for Lacrê. The image should feel refined and intentional, never juvenile, overly technical or generic-dropship. Use the Lacrê palette naturally: #2F5D50 as the primary brand color, #FBF7F3 as a clean neutral background, #4C8C6B as a controlled accent (CTAs, highlights), #E8A7A0 only as a small pop of color (never dominating the frame).\n\nPRODUCT FIDELITY\nPreserve the exact Caixinha Presente Glow (3 itens originais selecionados) silhouette, materials, hardware, seams, colors and proportions shown in the separate Caixinha Presente Glow (3 itens originais selecionados) Product Master photographs. Show Para quando você quer acertar no presente sem saber a rotina dela.. Do not add, remove, enlarge or redesign any functional element. Do not invent pockets, closures, certifications, labels, textures, seams or accessories beyond what the Product Master shows. Maintain plausible scale, gravity, tension, material behavior and contact shadows.\n\nBRAND AND LEGAL CLEANUP\nRemove all competitor logos, trademarks, distinctive competitor prints, patches, watermarks and readable brand text from the reference. Do not imitate proprietary artwork, mascots or packaging design. Apply only the approved Lacrê identity when a brand mark is genuinely visible and physically plausible. Do not place promotional copy, prices, reviews or unverified technical claims inside the image.\n\nQUALITY CONTROL\nPhotorealistic commercial photography, natural anatomy, correct fingers/hands when present, realistic material response, accurate reflections, clean color separation, high micro-detail at the focal plane, restrained sharpening, no CGI gloss, no surreal elements and no visual clutter. Deliver a single finished image at 2048 x 2048 px (or 1600 x 2000 px for on-body lifestyle scenes), sRGB, with safe crop margins for mobile and desktop."
+        },
+        {
+          "position": 3,
+          "type": "Competitor carousel image 3 of 3",
+          "description": "Competitor carousel image 3 of 3, from the Jini Cosméticos PDP.",
+          "reference_file": "Referencia de imagens - cena e prompt/caixinha-presente-glow/carrossel-concorrente/referencia-03.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/zero-poros-236227a1b75d3b58b017655517667668-1024-1024.webp",
+          "prompt": "Create one premium e-commerce PDP image for Lacrê. This is image 3 of 3 in the Caixinha Presente Glow (3 itens originais selecionados) carousel (scene: \"Competitor carousel image 3 of 3\").\n\nREFERENCE HIERARCHY\n1. Use the attached competitor scene reference only for composition, camera position, crop, visual rhythm, lighting logic, body pose and product-to-frame ratio.\n2. Use the separately attached Caixinha Presente Glow (3 itens originais selecionados) Product Master photographs as the sole authority for the product itself.\n3. If the two references conflict, the Product Master always wins for every physical product detail.\n\nART DIRECTION\nReproduce the composition, camera framing, crop, lighting direction and mood of the attached competitor reference image (scene: \"Competitor carousel image 3 of 3\", from Jini Cosméticos). Build a premium, confident visual language for Lacrê. The image should feel refined and intentional, never juvenile, overly technical or generic-dropship. Use the Lacrê palette naturally: #2F5D50 as the primary brand color, #FBF7F3 as a clean neutral background, #4C8C6B as a controlled accent (CTAs, highlights), #E8A7A0 only as a small pop of color (never dominating the frame).\n\nPRODUCT FIDELITY\nPreserve the exact Caixinha Presente Glow (3 itens originais selecionados) silhouette, materials, hardware, seams, colors and proportions shown in the separate Caixinha Presente Glow (3 itens originais selecionados) Product Master photographs. Show Para quando você quer acertar no presente sem saber a rotina dela.. Do not add, remove, enlarge or redesign any functional element. Do not invent pockets, closures, certifications, labels, textures, seams or accessories beyond what the Product Master shows. Maintain plausible scale, gravity, tension, material behavior and contact shadows.\n\nBRAND AND LEGAL CLEANUP\nRemove all competitor logos, trademarks, distinctive competitor prints, patches, watermarks and readable brand text from the reference. Do not imitate proprietary artwork, mascots or packaging design. Apply only the approved Lacrê identity when a brand mark is genuinely visible and physically plausible. Do not place promotional copy, prices, reviews or unverified technical claims inside the image.\n\nQUALITY CONTROL\nPhotorealistic commercial photography, natural anatomy, correct fingers/hands when present, realistic material response, accurate reflections, clean color separation, high micro-detail at the focal plane, restrained sharpening, no CGI gloss, no surreal elements and no visual clutter. Deliver a single finished image at 2048 x 2048 px (or 1600 x 2000 px for on-body lifestyle scenes), sRGB, with safe crop margins for mobile and desktop."
+        }
+      ]
+    },
+    {
+      "product_handle": "perfume-arabe-yara-100ml",
+      "product_name": "Lattafa Yara Eau de Parfum 100ml (lacrado)",
+      "competitor": "Duzan Parfum",
+      "competitor_page": "https://duzan.com.br/produtos/layali-mahra-100-ml-1kwai/",
+      "real_carousel_count": 1,
+      "downloaded_carousel_count": 1,
+      "amostrado": false,
+      "references": [
+        {
+          "position": 1,
+          "type": "Competitor carousel image 1 of 1",
+          "description": "Competitor carousel image 1 of 1, from the Duzan Parfum PDP.",
+          "reference_file": "Referencia de imagens - cena e prompt/perfume-arabe-yara-100ml/carrossel-concorrente/referencia-01.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/004/258/720/products/layali-mahra-343360b53a14558caf17968303693763-1024-1024.webp",
+          "prompt": "Create one premium e-commerce PDP image for Lacrê. This is image 1 of 1 in the Lattafa Yara Eau de Parfum 100ml (lacrado) carousel (scene: \"Competitor carousel image 1 of 1\").\n\nREFERENCE HIERARCHY\n1. Use the attached competitor scene reference only for composition, camera position, crop, visual rhythm, lighting logic, body pose and product-to-frame ratio.\n2. Use the separately attached Lattafa Yara Eau de Parfum 100ml (lacrado) Product Master photographs as the sole authority for the product itself.\n3. If the two references conflict, the Product Master always wins for every physical product detail.\n\nART DIRECTION\nReproduce the composition, camera framing, crop, lighting direction and mood of the attached competitor reference image (scene: \"Competitor carousel image 1 of 1\", from Duzan Parfum). Build a premium, confident visual language for Lacrê. The image should feel refined and intentional, never juvenile, overly technical or generic-dropship. Use the Lacrê palette naturally: #2F5D50 as the primary brand color, #FBF7F3 as a clean neutral background, #4C8C6B as a controlled accent (CTAs, highlights), #E8A7A0 only as a small pop of color (never dominating the frame).\n\nPRODUCT FIDELITY\nPreserve the exact Lattafa Yara Eau de Parfum 100ml (lacrado) silhouette, materials, hardware, seams, colors and proportions shown in the separate Lattafa Yara Eau de Parfum 100ml (lacrado) Product Master photographs. Show O frasco inteiro, lacrado, do jeito que saiu da fábrica.. Do not add, remove, enlarge or redesign any functional element. Do not invent pockets, closures, certifications, labels, textures, seams or accessories beyond what the Product Master shows. Maintain plausible scale, gravity, tension, material behavior and contact shadows.\n\nBRAND AND LEGAL CLEANUP\nRemove all competitor logos, trademarks, distinctive competitor prints, patches, watermarks and readable brand text from the reference. Do not imitate proprietary artwork, mascots or packaging design. Apply only the approved Lacrê identity when a brand mark is genuinely visible and physically plausible. Do not place promotional copy, prices, reviews or unverified technical claims inside the image.\n\nQUALITY CONTROL\nPhotorealistic commercial photography, natural anatomy, correct fingers/hands when present, realistic material response, accurate reflections, clean color separation, high micro-detail at the focal plane, restrained sharpening, no CGI gloss, no surreal elements and no visual clutter. Deliver a single finished image at 2048 x 2048 px (or 1600 x 2000 px for on-body lifestyle scenes), sRGB, with safe crop margins for mobile and desktop."
+        }
+      ]
+    }
+  ]
+}

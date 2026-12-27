@@ -1,0 +1,108 @@
+{
+ "jinicosmeticos.com.br": {
+  "visitas": "46.6K",
+  "rankGlobal": "561,943",
+  "rankPais": "58,677",
+  "rankCategoria": "215",
+  "bounce": "44.83%",
+  "pagesPerVisit": "3.63",
+  "duracao": "00:02:00",
+  "paises": [
+   {
+    "pais": "Brazil",
+    "pct": "100%"
+   }
+  ],
+  "status": "OK",
+  "print": "prints/sw-jinicosmeticos_com_br.jpg",
+  "dominio": "jinicosmeticos.com.br"
+ },
+ "kscosmeticos.com.br": {
+  "visitas": "61.2K",
+  "rankGlobal": "520,992",
+  "rankPais": "54,670",
+  "rankCategoria": "198",
+  "bounce": "76.46%",
+  "pagesPerVisit": "2.25",
+  "duracao": "00:01:08",
+  "rank3mAtras": "609,546",
+  "rankAtual": "520,992",
+  "paises": [
+   {
+    "pais": "Brazil",
+    "pct": "100%"
+   },
+   {
+    "pais": "Age Distribution",
+    "pct": "17.85%"
+   },
+   {
+    "pais": "Female",
+    "pct": "70.73%"
+   },
+   {
+    "pais": "Male",
+    "pct": "29.27%"
+   }
+  ],
+  "pctMasculino": "29.27%",
+  "pctFeminino": "29.27%",
+  "status": "OK",
+  "print": "prints/sw-kscosmeticos_com_br.jpg",
+  "dominio": "kscosmeticos.com.br"
+ },
+ "tathiimportados.com": {
+  "visitas": "7.3K",
+  "rankGlobal": "1,900,679",
+  "rankPais": "166,820",
+  "rankCategoria": null,
+  "bounce": "27.54%",
+  "pagesPerVisit": "5.08",
+  "duracao": "00:08:57",
+  "paises": [
+   {
+    "pais": "Brazil",
+    "pct": "100%"
+   }
+  ],
+  "status": "OK",
+  "print": "prints/sw-tathiimportados_com.jpg",
+  "dominio": "tathiimportados.com"
+ },
+ "duzan.com.br": {
+  "visitas": "2.1K",
+  "rankGlobal": "4,865,544",
+  "rankPais": "355,420",
+  "rankCategoria": null,
+  "bounce": "22.03%",
+  "pagesPerVisit": "3.89",
+  "duracao": "00:01:13",
+  "paises": [
+   {
+    "pais": "Brazil",
+    "pct": "100%"
+   }
+  ],
+  "status": "OK",
+  "print": "prints/sw-duzan_com_br.jpg",
+  "dominio": "duzan.com.br"
+ },
+ "sahimportados.com.br": {
+  "visitas": "2.9K",
+  "rankGlobal": "3,249,530",
+  "rankPais": "264,744",
+  "rankCategoria": null,
+  "bounce": "24.61%",
+  "pagesPerVisit": "5.08",
+  "duracao": "00:05:34",
+  "paises": [
+   {
+    "pais": "Brazil",
+    "pct": "100%"
+   }
+  ],
+  "status": "OK",
+  "print": "prints/sw-sahimportados_com_br.jpg",
+  "dominio": "sahimportados.com.br"
+ }
+}

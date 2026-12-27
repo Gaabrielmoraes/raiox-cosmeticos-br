@@ -1,0 +1,266 @@
+{
+  "generated_at": "2026-12-27T17:31:38.458Z",
+  "rule": "Carrossel da PDP do concorrente campeão por produto (lojas Nuvemshop/UpZero, coletado por navegador). Teto 8, amostra espaçada quando passa do teto.",
+  "products": [
+    {
+      "product_handle": "ampola-centella-55ml",
+      "competitor": "Jini Cosméticos",
+      "competitor_product_title": "SKIN1004 Ampola Madagascar Centella 55ml",
+      "competitor_page": "https://jinicosmeticos.com.br/produtos/skin1004-ampola-madagascar-centella-55ml/",
+      "competitor_json": null,
+      "real_carousel_count": 4,
+      "downloaded_carousel_count": 4,
+      "amostrado": false,
+      "files": [
+        {
+          "position": 1,
+          "original_index_no_carrossel_real": 1,
+          "file": "carrossel-concorrente/referencia-01.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/3-97d6dc6cfa37f48b5417725566374690-1024-1024.webp",
+          "alt": null,
+          "bytes": 88294
+        },
+        {
+          "position": 2,
+          "original_index_no_carrossel_real": 2,
+          "file": "carrossel-concorrente/referencia-02.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/1-c3ddac85248475f0a117725566370579-1024-1024.webp",
+          "alt": null,
+          "bytes": 83206
+        },
+        {
+          "position": 3,
+          "original_index_no_carrossel_real": 3,
+          "file": "carrossel-concorrente/referencia-03.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/2-f805f464c0b678338617725566375552-1024-1024.webp",
+          "alt": null,
+          "bytes": 106730
+        },
+        {
+          "position": 4,
+          "original_index_no_carrossel_real": 4,
+          "file": "carrossel-concorrente/referencia-04.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/4-5c1e6590a03a242d7417725566374271-1024-1024.webp",
+          "alt": null,
+          "bytes": 53412
+        }
+      ]
+    },
+    {
+      "product_handle": "espuma-limpeza-centella-125ml",
+      "competitor": "Jini Cosméticos",
+      "competitor_product_title": "SKIN1004 Espuma de Limpeza Facial Centella Madagascar 125ml",
+      "competitor_page": "https://jinicosmeticos.com.br/produtos/skin1004-espuma-de-limpeza-facial-centella-madagascar-125ml/",
+      "competitor_json": null,
+      "real_carousel_count": 4,
+      "downloaded_carousel_count": 4,
+      "amostrado": false,
+      "files": [
+        {
+          "position": 1,
+          "original_index_no_carrossel_real": 1,
+          "file": "carrossel-concorrente/referencia-01.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/34-a270788acb43fb2f7e17725640907190-1024-1024.webp",
+          "alt": null,
+          "bytes": 52772
+        },
+        {
+          "position": 2,
+          "original_index_no_carrossel_real": 2,
+          "file": "carrossel-concorrente/referencia-02.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/32-e2f2925e01a71153d417725640906096-1024-1024.webp",
+          "alt": null,
+          "bytes": 64632
+        },
+        {
+          "position": 3,
+          "original_index_no_carrossel_real": 3,
+          "file": "carrossel-concorrente/referencia-03.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/33-546e1a9c76c84898cb17725640910029-1024-1024.webp",
+          "alt": null,
+          "bytes": 47752
+        },
+        {
+          "position": 4,
+          "original_index_no_carrossel_real": 4,
+          "file": "carrossel-concorrente/referencia-04.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/31-3b7ef289502a69380117725640908094-1024-1024.webp",
+          "alt": null,
+          "bytes": 38288
+        }
+      ]
+    },
+    {
+      "product_handle": "creme-calmante-centella-75ml",
+      "competitor": "Jini Cosméticos",
+      "competitor_product_title": "SKIN1004 Creme Calmante Centella Madagascar 75ml",
+      "competitor_page": "https://jinicosmeticos.com.br/produtos/skin1004-creme-calmante-centella-madagascar-75ml/",
+      "competitor_json": null,
+      "real_carousel_count": 3,
+      "downloaded_carousel_count": 3,
+      "amostrado": false,
+      "files": [
+        {
+          "position": 1,
+          "original_index_no_carrossel_real": 1,
+          "file": "carrossel-concorrente/referencia-01.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/41-78de4d5665f3bb01d717725664820171-1024-1024.webp",
+          "alt": null,
+          "bytes": 55632
+        },
+        {
+          "position": 2,
+          "original_index_no_carrossel_real": 2,
+          "file": "carrossel-concorrente/referencia-02.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/40-09e229916b09516a5e17725664823972-1024-1024.webp",
+          "alt": null,
+          "bytes": 76316
+        },
+        {
+          "position": 3,
+          "original_index_no_carrossel_real": 3,
+          "file": "carrossel-concorrente/referencia-03.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/42-81a5e2becb743dfd1c17725664823746-1024-1024.webp",
+          "alt": null,
+          "bytes": 86886
+        }
+      ]
+    },
+    {
+      "product_handle": "kit-rotina-centella-3-passos",
+      "competitor": "Jini Cosméticos",
+      "competitor_product_title": "SKIN1004 - Kit de Viagem Centella (Com 5 miniaturas)",
+      "competitor_page": "https://jinicosmeticos.com.br/produtos/skin1004-kit-de-viagem-centella-com-5-miniaturas-l7kbd/",
+      "competitor_json": null,
+      "real_carousel_count": 4,
+      "downloaded_carousel_count": 4,
+      "amostrado": false,
+      "files": [
+        {
+          "position": 1,
+          "original_index_no_carrossel_real": 1,
+          "file": "carrossel-concorrente/referencia-01.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/6-58d5548bcfea12b22217671291886925-1024-1024.webp",
+          "alt": null,
+          "bytes": 112352
+        },
+        {
+          "position": 2,
+          "original_index_no_carrossel_real": 2,
+          "file": "carrossel-concorrente/referencia-02.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/3-2481d68e1920cf070617671291890859-1024-1024.webp",
+          "alt": null,
+          "bytes": 320560
+        },
+        {
+          "position": 3,
+          "original_index_no_carrossel_real": 3,
+          "file": "carrossel-concorrente/referencia-03.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/5-42e8b5278a495d3c5b17671291890221-1024-1024.webp",
+          "alt": null,
+          "bytes": 74344
+        },
+        {
+          "position": 4,
+          "original_index_no_carrossel_real": 4,
+          "file": "carrossel-concorrente/referencia-04.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/2-60d3bc7f34927149ec17671291883102-1024-1024.webp",
+          "alt": null,
+          "bytes": 91770
+        }
+      ]
+    },
+    {
+      "product_handle": "mascara-facial-centella-1un",
+      "competitor": "Jini Cosméticos",
+      "competitor_product_title": "SKIN1004 Máscara Facial de Ampola de Gel Aquoso Centella 25ml x5",
+      "competitor_page": "https://jinicosmeticos.com.br/produtos/skin1004-mascara-de-ampola-de-gel-aquoso-centella-25ml-x5/",
+      "competitor_json": null,
+      "real_carousel_count": 3,
+      "downloaded_carousel_count": 3,
+      "amostrado": false,
+      "files": [
+        {
+          "position": 1,
+          "original_index_no_carrossel_real": 1,
+          "file": "carrossel-concorrente/referencia-01.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/13-699e32563ceaa895ba17725590731277-1024-1024.webp",
+          "alt": null,
+          "bytes": 77050
+        },
+        {
+          "position": 2,
+          "original_index_no_carrossel_real": 2,
+          "file": "carrossel-concorrente/referencia-02.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/15-3b03040811a1d094aa17725590851465-1024-1024.webp",
+          "alt": null,
+          "bytes": 55532
+        },
+        {
+          "position": 3,
+          "original_index_no_carrossel_real": 3,
+          "file": "carrossel-concorrente/referencia-03.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/16-4ff8053b2904e43cb917725590955668-1024-1024.webp",
+          "alt": null,
+          "bytes": 44026
+        }
+      ]
+    },
+    {
+      "product_handle": "caixinha-presente-glow",
+      "competitor": "Jini Cosméticos",
+      "competitor_product_title": "MEDICUBE Toner Pads Zero Poros 2.0 70pad",
+      "competitor_page": "https://jinicosmeticos.com.br/produtos/medicube-toner-pads-zero-poros-2-0-70pad-lke4r/",
+      "competitor_json": null,
+      "real_carousel_count": 3,
+      "downloaded_carousel_count": 3,
+      "amostrado": false,
+      "files": [
+        {
+          "position": 1,
+          "original_index_no_carrossel_real": 1,
+          "file": "carrossel-concorrente/referencia-01.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/12-3c8d0bf09d651bca9817726287183651-1024-1024.webp",
+          "alt": null,
+          "bytes": 65454
+        },
+        {
+          "position": 2,
+          "original_index_no_carrossel_real": 2,
+          "file": "carrossel-concorrente/referencia-02.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/13-66544a3908d3a54ef317726287185900-1024-1024.webp",
+          "alt": null,
+          "bytes": 55150
+        },
+        {
+          "position": 3,
+          "original_index_no_carrossel_real": 3,
+          "file": "carrossel-concorrente/referencia-03.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/005/226/087/products/zero-poros-236227a1b75d3b58b017655517667668-1024-1024.webp",
+          "alt": null,
+          "bytes": 118694
+        }
+      ]
+    },
+    {
+      "product_handle": "perfume-arabe-yara-100ml",
+      "competitor": "Duzan Parfum",
+      "competitor_product_title": "Layali – Mahra – 100 ml",
+      "competitor_page": "https://duzan.com.br/produtos/layali-mahra-100-ml-1kwai/",
+      "competitor_json": null,
+      "real_carousel_count": 1,
+      "downloaded_carousel_count": 1,
+      "amostrado": false,
+      "files": [
+        {
+          "position": 1,
+          "original_index_no_carrossel_real": 1,
+          "file": "carrossel-concorrente/referencia-01.webp",
+          "source_image_url": "https://acdn-us.mitiendanube.com/stores/004/258/720/products/layali-mahra-343360b53a14558caf17968303693763-1024-1024.webp",
+          "alt": null,
+          "bytes": 129436
+        }
+      ]
+    }
+  ]
+}
